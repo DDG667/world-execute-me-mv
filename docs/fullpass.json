@@ -1,0 +1,2783 @@
+{
+  "measuredAt": "2026-11-27T17:14:01.174Z",
+  "renderer": "ANGLE (NVIDIA, Vulkan 1.4.357 (NVIDIA NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D19)), NVIDIA)",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "duration": 211.94449,
+  "finalTime": 211.94449,
+  "playingAtEnd": false,
+  "sectionsVisited": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "sampleCount": 211,
+  "minFps": 59.38880610869613,
+  "meanFps": 60.09583853265817,
+  "maxFrameMs": 19.076746526252684,
+  "finalMemory": {
+    "geometries": 109,
+    "textures": 12
+  },
+  "errors": [],
+  "warnings": [],
+  "samples": [
+    {
+      "t": 0.992,
+      "fps": 60.244871148227546,
+      "frameMs": 17.83152542982814,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 41,
+      "triangles": 34016,
+      "points": 336
+    },
+    {
+      "t": 1.9946666666666664,
+      "fps": 60.00830723456549,
+      "frameMs": 16.673032724044027,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 41,
+      "triangles": 34016,
+      "points": 336
+    },
+    {
+      "t": 2.9973333333333336,
+      "fps": 59.994845477404766,
+      "frameMs": 16.66856556170755,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 41,
+      "triangles": 34016,
+      "points": 336
+    },
+    {
+      "t": 4,
+      "fps": 60.02943043286709,
+      "frameMs": 16.659328837731476,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 50,
+      "triangles": 35122,
+      "points": 336
+    },
+    {
+      "t": 4.992,
+      "fps": 60.006869928679365,
+      "frameMs": 16.665127998245833,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 64,
+      "triangles": 35406,
+      "points": 336
+    },
+    {
+      "t": 5.994666666666666,
+      "fps": 60.018723893697064,
+      "frameMs": 16.66172664655036,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 83,
+      "triangles": 37494,
+      "points": 336
+    },
+    {
+      "t": 6.997333333333333,
+      "fps": 60.01514907395989,
+      "frameMs": 16.662715315831374,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 92,
+      "triangles": 40414,
+      "points": 336
+    },
+    {
+      "t": 8,
+      "fps": 60.55733969769797,
+      "frameMs": 16.687738013244974,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 102,
+      "triangles": 40528,
+      "points": 848
+    },
+    {
+      "t": 8.992,
+      "fps": 59.99195980140868,
+      "frameMs": 16.670748315934357,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 102,
+      "triangles": 40528,
+      "points": 848
+    },
+    {
+      "t": 9.994666666666667,
+      "fps": 60.00304229389816,
+      "frameMs": 16.66795026526671,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 102,
+      "triangles": 40528,
+      "points": 848
+    },
+    {
+      "t": 10.997333333333334,
+      "fps": 60.0592090380855,
+      "frameMs": 16.65282308875642,
+      "section": "S01",
+      "memory": {
+        "geometries": 2440,
+        "textures": 193
+      },
+      "calls": 95,
+      "triangles": 41090,
+      "points": 336
+    },
+    {
+      "t": 12,
+      "fps": 60.02532565476588,
+      "frameMs": 16.660121098380554,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 34,
+      "triangles": 7081,
+      "points": 262642
+    },
+    {
+      "t": 12.992,
+      "fps": 59.98370854982952,
+      "frameMs": 16.67159348753814,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 34,
+      "triangles": 7081,
+      "points": 262642
+    },
+    {
+      "t": 13.994666666666667,
+      "fps": 59.99818546907791,
+      "frameMs": 16.667354349807884,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 34,
+      "triangles": 7081,
+      "points": 262642
+    },
+    {
+      "t": 14.997333333333334,
+      "fps": 60.010750124348306,
+      "frameMs": 16.663993179117593,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 16,
+      "fps": 60.03331584168872,
+      "frameMs": 16.66049479211894,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 16.992,
+      "fps": 60.009853296211084,
+      "frameMs": 16.664969451663424,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 17.994666666666667,
+      "fps": 59.98855372563454,
+      "frameMs": 16.67020819466859,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 18.997333333333334,
+      "fps": 60.00485710289194,
+      "frameMs": 16.66590099226648,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 19.989333333333335,
+      "fps": 60.01794187253775,
+      "frameMs": 16.661952694760878,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 20.992,
+      "fps": 59.98323379823645,
+      "frameMs": 16.671798381048593,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 21.994666666666667,
+      "fps": 60.002427687232874,
+      "frameMs": 16.666420423079096,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 22.997333333333334,
+      "fps": 59.9804235642927,
+      "frameMs": 16.672240527129166,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 23.989333333333335,
+      "fps": 60.0247897392017,
+      "frameMs": 16.6600064474839,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 24.992,
+      "fps": 70.50973346931781,
+      "frameMs": 16.972309658203507,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 25.994666666666667,
+      "fps": 60.07786522284303,
+      "frameMs": 16.666903024521904,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 26.997333333333334,
+      "fps": 59.96769116399633,
+      "frameMs": 16.676211908267135,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 27.989333333333335,
+      "fps": 60.02406497840999,
+      "frameMs": 16.660753770528775,
+      "section": "S02",
+      "memory": {
+        "geometries": 2353,
+        "textures": 192
+      },
+      "calls": 38,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 28.992,
+      "fps": 60.000575413050285,
+      "frameMs": 16.66681077564595,
+      "section": "S02",
+      "memory": {
+        "geometries": 2354,
+        "textures": 192
+      },
+      "calls": 39,
+      "triangles": 7225,
+      "points": 262642
+    },
+    {
+      "t": 29.994666666666667,
+      "fps": 59.994218682083236,
+      "frameMs": 16.66868459700742,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 69,
+      "triangles": 9764,
+      "points": 110
+    },
+    {
+      "t": 30.997333333333337,
+      "fps": 59.99218195977199,
+      "frameMs": 16.66909846677167,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 69,
+      "triangles": 9764,
+      "points": 110
+    },
+    {
+      "t": 31.989333333333335,
+      "fps": 60.06815607307571,
+      "frameMs": 16.6518143173704,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 96,
+      "triangles": 9878,
+      "points": 110
+    },
+    {
+      "t": 32.992000000000004,
+      "fps": 60.089134891434995,
+      "frameMs": 16.648455247405405,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 132,
+      "triangles": 10580,
+      "points": 110
+    },
+    {
+      "t": 33.99466666666667,
+      "fps": 60.096078496020795,
+      "frameMs": 16.646543902177413,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 85,
+      "triangles": 14352,
+      "points": 110
+    },
+    {
+      "t": 34.99733333333334,
+      "fps": 60.10457346783693,
+      "frameMs": 16.64085264022633,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 83,
+      "triangles": 17176,
+      "points": 110
+    },
+    {
+      "t": 35.989333333333335,
+      "fps": 60.08882344218799,
+      "frameMs": 16.644201018721397,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 85,
+      "triangles": 17452,
+      "points": 110
+    },
+    {
+      "t": 36.992000000000004,
+      "fps": 59.97928897641668,
+      "frameMs": 16.673307279691937,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 104,
+      "triangles": 18964,
+      "points": 110
+    },
+    {
+      "t": 37.99466666666667,
+      "fps": 59.985825917750674,
+      "frameMs": 16.670998194021205,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 54,
+      "triangles": 11112,
+      "points": 110
+    },
+    {
+      "t": 38.99733333333334,
+      "fps": 60.00839551760443,
+      "frameMs": 16.664518508210104,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 76,
+      "triangles": 11564,
+      "points": 110
+    },
+    {
+      "t": 39.989333333333335,
+      "fps": 59.99897034249881,
+      "frameMs": 16.667250451650535,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 76,
+      "triangles": 11600,
+      "points": 110
+    },
+    {
+      "t": 40.992000000000004,
+      "fps": 60.04197083095977,
+      "frameMs": 16.656424453736616,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 131,
+      "triangles": 20140,
+      "points": 110
+    },
+    {
+      "t": 41.99466666666667,
+      "fps": 59.94978323257218,
+      "frameMs": 16.68099002835461,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 214,
+      "triangles": 48982,
+      "points": 110
+    },
+    {
+      "t": 42.99733333333334,
+      "fps": 60.04129845701334,
+      "frameMs": 16.656354017117202,
+      "section": "S03",
+      "memory": {
+        "geometries": 2328,
+        "textures": 186
+      },
+      "calls": 143,
+      "triangles": 21284,
+      "points": 110
+    },
+    {
+      "t": 43.989333333333335,
+      "fps": 59.97852868861721,
+      "frameMs": 16.673087246533736,
+      "section": "S03",
+      "memory": {
+        "geometries": 2330,
+        "textures": 186
+      },
+      "calls": 200,
+      "triangles": 28322,
+      "points": 110
+    },
+    {
+      "t": 44.992000000000004,
+      "fps": 59.98885605829101,
+      "frameMs": 16.66998132358968,
+      "section": "S04",
+      "memory": {
+        "geometries": 1963,
+        "textures": 182
+      },
+      "calls": 47,
+      "triangles": 7856,
+      "points": 1445
+    },
+    {
+      "t": 45.99466666666667,
+      "fps": 60.00873120865356,
+      "frameMs": 16.66462960578226,
+      "section": "S04",
+      "memory": {
+        "geometries": 1963,
+        "textures": 182
+      },
+      "calls": 82,
+      "triangles": 2168,
+      "points": 844
+    },
+    {
+      "t": 46.99733333333334,
+      "fps": 59.99869304149529,
+      "frameMs": 16.667323134436792,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 154,
+      "triangles": 2512,
+      "points": 844
+    },
+    {
+      "t": 47.989333333333335,
+      "fps": 59.99200822811724,
+      "frameMs": 16.669666628172564,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 46,
+      "triangles": 146,
+      "points": 844
+    },
+    {
+      "t": 48.992000000000004,
+      "fps": 59.99604144953747,
+      "frameMs": 16.668082784339283,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 20,
+      "triangles": 122,
+      "points": 844
+    },
+    {
+      "t": 49.99466666666667,
+      "fps": 60.02408719154979,
+      "frameMs": 16.660361531014168,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 26,
+      "triangles": 466,
+      "points": 5844
+    },
+    {
+      "t": 50.99733333333334,
+      "fps": 60.00207364790353,
+      "frameMs": 16.66626898915548,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 26,
+      "triangles": 466,
+      "points": 5844
+    },
+    {
+      "t": 51.989333333333335,
+      "fps": 60.02735325680061,
+      "frameMs": 16.659314077154058,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 171,
+      "triangles": 3768,
+      "points": 844
+    },
+    {
+      "t": 52.992000000000004,
+      "fps": 60.01700371115464,
+      "frameMs": 16.662223619876766,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 171,
+      "triangles": 3768,
+      "points": 844
+    },
+    {
+      "t": 53.99466666666667,
+      "fps": 60.134714001390975,
+      "frameMs": 16.660674479595105,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 171,
+      "triangles": 3768,
+      "points": 844
+    },
+    {
+      "t": 54.99733333333334,
+      "fps": 60.03117855781193,
+      "frameMs": 16.66221735857876,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 172,
+      "triangles": 3770,
+      "points": 844
+    },
+    {
+      "t": 55.989333333333335,
+      "fps": 59.90310027166292,
+      "frameMs": 16.70197819212997,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 33,
+      "triangles": 13146,
+      "points": 984
+    },
+    {
+      "t": 56.992000000000004,
+      "fps": 60.059300685456535,
+      "frameMs": 16.655783548867937,
+      "section": "S04",
+      "memory": {
+        "geometries": 1972,
+        "textures": 182
+      },
+      "calls": 40,
+      "triangles": 13146,
+      "points": 984
+    },
+    {
+      "t": 57.99466666666667,
+      "fps": 59.952096690860444,
+      "frameMs": 16.687586730058467,
+      "section": "S04",
+      "memory": {
+        "geometries": 1984,
+        "textures": 182
+      },
+      "calls": 56,
+      "triangles": 13952,
+      "points": 984
+    },
+    {
+      "t": 58.99733333333334,
+      "fps": 60.086725892397794,
+      "frameMs": 16.64830438290098,
+      "section": "S04",
+      "memory": {
+        "geometries": 1990,
+        "textures": 182
+      },
+      "calls": 43,
+      "triangles": 744,
+      "points": 984
+    },
+    {
+      "t": 59.989333333333335,
+      "fps": 60.04531812784625,
+      "frameMs": 16.738278764510422,
+      "section": "S05",
+      "memory": {
+        "geometries": 1645,
+        "textures": 180
+      },
+      "calls": 55,
+      "triangles": 23072,
+      "points": 320
+    },
+    {
+      "t": 60.992000000000004,
+      "fps": 60.26371529569862,
+      "frameMs": 16.650265023462175,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 67,
+      "triangles": 23990,
+      "points": 320
+    },
+    {
+      "t": 61.994666666666674,
+      "fps": 60.010826144139685,
+      "frameMs": 16.664289720451084,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 70,
+      "triangles": 25190,
+      "points": 320
+    },
+    {
+      "t": 62.99733333333333,
+      "fps": 59.971493343582175,
+      "frameMs": 16.674849637959657,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 76,
+      "triangles": 31742,
+      "points": 320
+    },
+    {
+      "t": 63.989333333333335,
+      "fps": 60.0188146345595,
+      "frameMs": 16.662132713430747,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 76,
+      "triangles": 31758,
+      "points": 320
+    },
+    {
+      "t": 64.992,
+      "fps": 60.03612687010719,
+      "frameMs": 16.658259088848368,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 64,
+      "triangles": 30848,
+      "points": 320
+    },
+    {
+      "t": 65.99466666666667,
+      "fps": 60.16970786288894,
+      "frameMs": 16.650529304247293,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 64,
+      "triangles": 30848,
+      "points": 320
+    },
+    {
+      "t": 66.99733333333333,
+      "fps": 60.05890128275459,
+      "frameMs": 16.65204692739579,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 54,
+      "triangles": 178502,
+      "points": 1734
+    },
+    {
+      "t": 67.98933333333333,
+      "fps": 60.0169946909652,
+      "frameMs": 16.662799253534413,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 45,
+      "triangles": 165374,
+      "points": 1734
+    },
+    {
+      "t": 68.992,
+      "fps": 59.99098023383313,
+      "frameMs": 16.669928176945735,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 43,
+      "triangles": 165370,
+      "points": 1734
+    },
+    {
+      "t": 69.99466666666667,
+      "fps": 60.381068804675735,
+      "frameMs": 16.647599577989798,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 43,
+      "triangles": 169846,
+      "points": 1734
+    },
+    {
+      "t": 70.99733333333333,
+      "fps": 60.04465893563223,
+      "frameMs": 16.656574393999406,
+      "section": "S05",
+      "memory": {
+        "geometries": 1646,
+        "textures": 180
+      },
+      "calls": 52,
+      "triangles": 170422,
+      "points": 1734
+    },
+    {
+      "t": 71.98933333333333,
+      "fps": 60.00746930383232,
+      "frameMs": 16.665417857861616,
+      "section": "S05",
+      "memory": {
+        "geometries": 1647,
+        "textures": 180
+      },
+      "calls": 64,
+      "triangles": 174298,
+      "points": 1734
+    },
+    {
+      "t": 72.992,
+      "fps": 60.004239899577726,
+      "frameMs": 16.665967491804075,
+      "section": "S05",
+      "memory": {
+        "geometries": 1647,
+        "textures": 180
+      },
+      "calls": 61,
+      "triangles": 174294,
+      "points": 1734
+    },
+    {
+      "t": 73.99466666666667,
+      "fps": 60.20279576224396,
+      "frameMs": 17.309738191366566,
+      "section": "S05",
+      "memory": {
+        "geometries": 1647,
+        "textures": 180
+      },
+      "calls": 48,
+      "triangles": 173196,
+      "points": 1734
+    },
+    {
+      "t": 74.99733333333333,
+      "fps": 60.169463026326305,
+      "frameMs": 16.67445224054002,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 206,
+      "triangles": 18661,
+      "points": 1267
+    },
+    {
+      "t": 75.98933333333333,
+      "fps": 60.033550739327396,
+      "frameMs": 16.658126207936586,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 206,
+      "triangles": 18661,
+      "points": 1267
+    },
+    {
+      "t": 76.992,
+      "fps": 60.08052452042969,
+      "frameMs": 16.65040874228987,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 115,
+      "triangles": 18728,
+      "points": 1267
+    },
+    {
+      "t": 77.99466666666667,
+      "fps": 59.973595926572756,
+      "frameMs": 16.67456961546817,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 267,
+      "triangles": 29254,
+      "points": 934
+    },
+    {
+      "t": 78.99733333333333,
+      "fps": 59.98417959245183,
+      "frameMs": 16.672307904793314,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 267,
+      "triangles": 29654,
+      "points": 935
+    },
+    {
+      "t": 79.98933333333333,
+      "fps": 59.997573848839664,
+      "frameMs": 16.667554880412496,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 267,
+      "triangles": 29654,
+      "points": 935
+    },
+    {
+      "t": 80.992,
+      "fps": 60.019438497198806,
+      "frameMs": 16.662186438902662,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 267,
+      "triangles": 29654,
+      "points": 935
+    },
+    {
+      "t": 81.99466666666667,
+      "fps": 60.00471681881551,
+      "frameMs": 16.66601739128899,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 106,
+      "triangles": 14015,
+      "points": 1289
+    },
+    {
+      "t": 82.99733333333333,
+      "fps": 59.995520781995126,
+      "frameMs": 16.668621535209372,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 106,
+      "triangles": 14015,
+      "points": 1289
+    },
+    {
+      "t": 83.98933333333333,
+      "fps": 60.04523235420546,
+      "frameMs": 16.661649209904517,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 106,
+      "triangles": 14015,
+      "points": 1289
+    },
+    {
+      "t": 84.992,
+      "fps": 60.00430673626703,
+      "frameMs": 16.66619923779776,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 106,
+      "triangles": 14015,
+      "points": 1289
+    },
+    {
+      "t": 85.99466666666667,
+      "fps": 59.99440381475851,
+      "frameMs": 16.668574928122858,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 88,
+      "triangles": 3614,
+      "points": 917
+    },
+    {
+      "t": 86.99733333333333,
+      "fps": 59.96094139951995,
+      "frameMs": 16.678109400196025,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 89,
+      "triangles": 3966,
+      "points": 917
+    },
+    {
+      "t": 87.98933333333333,
+      "fps": 60.044131151740544,
+      "frameMs": 16.656865539336316,
+      "section": "S06",
+      "memory": {
+        "geometries": 1531,
+        "textures": 171
+      },
+      "calls": 87,
+      "triangles": 3606,
+      "points": 917
+    },
+    {
+      "t": 88.992,
+      "fps": 59.96250371689545,
+      "frameMs": 16.6777548426667,
+      "section": "S07",
+      "memory": {
+        "geometries": 971,
+        "textures": 166
+      },
+      "calls": 94,
+      "triangles": 2270,
+      "points": 185
+    },
+    {
+      "t": 89.99466666666667,
+      "fps": 59.99627364593684,
+      "frameMs": 16.667992413657604,
+      "section": "S07",
+      "memory": {
+        "geometries": 971,
+        "textures": 166
+      },
+      "calls": 93,
+      "triangles": 2268,
+      "points": 185
+    },
+    {
+      "t": 90.99733333333333,
+      "fps": 60.02163869231211,
+      "frameMs": 16.66213648513408,
+      "section": "S07",
+      "memory": {
+        "geometries": 971,
+        "textures": 166
+      },
+      "calls": 93,
+      "triangles": 2268,
+      "points": 185
+    },
+    {
+      "t": 91.98933333333333,
+      "fps": 60.03251033572829,
+      "frameMs": 16.657995137471325,
+      "section": "S07",
+      "memory": {
+        "geometries": 979,
+        "textures": 168
+      },
+      "calls": 118,
+      "triangles": 6412,
+      "points": 185
+    },
+    {
+      "t": 92.992,
+      "fps": 59.98400904115209,
+      "frameMs": 16.67139542025714,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 93,
+      "triangles": 2268,
+      "points": 185
+    },
+    {
+      "t": 93.99466666666667,
+      "fps": 60.01774984731372,
+      "frameMs": 16.662223354816604,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 163,
+      "triangles": 21542,
+      "points": 506
+    },
+    {
+      "t": 94.99733333333333,
+      "fps": 60.02077619694549,
+      "frameMs": 16.661120092005415,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 89,
+      "triangles": 20500,
+      "points": 416
+    },
+    {
+      "t": 95.98933333333333,
+      "fps": 60.09485059473246,
+      "frameMs": 16.66347630396859,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 117,
+      "triangles": 44750,
+      "points": 416
+    },
+    {
+      "t": 96.992,
+      "fps": 60.01899453585891,
+      "frameMs": 16.665356999732413,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 51,
+      "triangles": 26484,
+      "points": 95
+    },
+    {
+      "t": 97.99466666666667,
+      "fps": 59.992184976090286,
+      "frameMs": 16.66902390663163,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 51,
+      "triangles": 26484,
+      "points": 95
+    },
+    {
+      "t": 98.99733333333333,
+      "fps": 60.42701491109024,
+      "frameMs": 16.661705377372908,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 59,
+      "triangles": 29188,
+      "points": 95
+    },
+    {
+      "t": 99.98933333333333,
+      "fps": 60.67420270911225,
+      "frameMs": 16.653496935623803,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 73,
+      "triangles": 26396,
+      "points": 113
+    },
+    {
+      "t": 100.992,
+      "fps": 59.9843734921774,
+      "frameMs": 16.672604954976666,
+      "section": "S07",
+      "memory": {
+        "geometries": 980,
+        "textures": 168
+      },
+      "calls": 45,
+      "triangles": 2146,
+      "points": 113
+    },
+    {
+      "t": 101.99466666666667,
+      "fps": 60.01809766177453,
+      "frameMs": 16.68506736337226,
+      "section": "S07",
+      "memory": {
+        "geometries": 986,
+        "textures": 168
+      },
+      "calls": 75,
+      "triangles": 22306,
+      "points": 157
+    },
+    {
+      "t": 102.98666666666666,
+      "fps": 60.03121746458933,
+      "frameMs": 16.6584226043306,
+      "section": "S07",
+      "memory": {
+        "geometries": 986,
+        "textures": 168
+      },
+      "calls": 73,
+      "triangles": 22306,
+      "points": 157
+    },
+    {
+      "t": 103.98933333333333,
+      "fps": 59.99397773815679,
+      "frameMs": 16.668887537917882,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 45,
+      "triangles": 74266,
+      "points": 1000950
+    },
+    {
+      "t": 104.992,
+      "fps": 60.03015193677777,
+      "frameMs": 16.65858200087992,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 45,
+      "triangles": 74266,
+      "points": 1000950
+    },
+    {
+      "t": 105.99466666666667,
+      "fps": 60.016211218423265,
+      "frameMs": 16.662645564902146,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 45,
+      "triangles": 74266,
+      "points": 1000950
+    },
+    {
+      "t": 106.98666666666666,
+      "fps": 60.00430942200563,
+      "frameMs": 16.66570594113103,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 45,
+      "triangles": 74266,
+      "points": 1000950
+    },
+    {
+      "t": 107.98933333333333,
+      "fps": 60.044570669320066,
+      "frameMs": 16.655579279860753,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 44,
+      "triangles": 129496,
+      "points": 1000950
+    },
+    {
+      "t": 108.992,
+      "fps": 60.0111332306371,
+      "frameMs": 16.664281792767905,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 38,
+      "triangles": 128536,
+      "points": 0
+    },
+    {
+      "t": 109.99466666666667,
+      "fps": 60.00221082656155,
+      "frameMs": 16.666611727869917,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 38,
+      "triangles": 128536,
+      "points": 0
+    },
+    {
+      "t": 110.98666666666666,
+      "fps": 59.987929807005884,
+      "frameMs": 16.670493564290116,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 39,
+      "triangles": 60456,
+      "points": 0
+    },
+    {
+      "t": 111.98933333333333,
+      "fps": 59.98240776383788,
+      "frameMs": 16.67204710878332,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 43,
+      "triangles": 67624,
+      "points": 0
+    },
+    {
+      "t": 112.992,
+      "fps": 59.989870162836084,
+      "frameMs": 16.66979727536115,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 43,
+      "triangles": 67624,
+      "points": 0
+    },
+    {
+      "t": 113.99466666666667,
+      "fps": 60.024879096818026,
+      "frameMs": 16.660293085142865,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 43,
+      "triangles": 67624,
+      "points": 0
+    },
+    {
+      "t": 114.98666666666666,
+      "fps": 59.97650662218328,
+      "frameMs": 16.67354341557779,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 43,
+      "triangles": 67624,
+      "points": 0
+    },
+    {
+      "t": 116.01066666666667,
+      "fps": 60.04857259808724,
+      "frameMs": 16.65348178821008,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 42,
+      "triangles": 64648,
+      "points": 0
+    },
+    {
+      "t": 117.01333333333334,
+      "fps": 60.01069104148592,
+      "frameMs": 16.685798692529108,
+      "section": "S08",
+      "memory": {
+        "geometries": 768,
+        "textures": 122
+      },
+      "calls": 42,
+      "triangles": 64648,
+      "points": 0
+    },
+    {
+      "t": 118.00533333333334,
+      "fps": 59.98404877421427,
+      "frameMs": 16.67175667452715,
+      "section": "S08",
+      "memory": {
+        "geometries": 769,
+        "textures": 122
+      },
+      "calls": 30,
+      "triangles": 45274,
+      "points": 1
+    },
+    {
+      "t": 119.008,
+      "fps": 60.04340174948662,
+      "frameMs": 16.654897549109773,
+      "section": "S09",
+      "memory": {
+        "geometries": 716,
+        "textures": 110
+      },
+      "calls": 201,
+      "triangles": 7600,
+      "points": 216
+    },
+    {
+      "t": 120.01066666666667,
+      "fps": 59.99644619972907,
+      "frameMs": 16.66795790084618,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 292,
+      "triangles": 20000,
+      "points": 225
+    },
+    {
+      "t": 121.01333333333334,
+      "fps": 59.98454010290264,
+      "frameMs": 16.671985366310153,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 291,
+      "triangles": 19998,
+      "points": 225
+    },
+    {
+      "t": 122.00533333333334,
+      "fps": 59.99345368399553,
+      "frameMs": 16.668948326832492,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 364,
+      "triangles": 20522,
+      "points": 275
+    },
+    {
+      "t": 123.008,
+      "fps": 60.008384727311835,
+      "frameMs": 16.66465337516904,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 341,
+      "triangles": 20522,
+      "points": 379
+    },
+    {
+      "t": 124.01066666666667,
+      "fps": 60.0079572455012,
+      "frameMs": 16.664853796456633,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 340,
+      "triangles": 20522,
+      "points": 325
+    },
+    {
+      "t": 125.00266666666667,
+      "fps": 60.014260058033486,
+      "frameMs": 16.66309703730425,
+      "section": "S09",
+      "memory": {
+        "geometries": 717,
+        "textures": 110
+      },
+      "calls": 342,
+      "triangles": 20520,
+      "points": 325
+    },
+    {
+      "t": 126.00533333333333,
+      "fps": 60.42741442911019,
+      "frameMs": 16.646175336984825,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 71,
+      "triangles": 3574,
+      "points": 0
+    },
+    {
+      "t": 127.008,
+      "fps": 59.99534623672858,
+      "frameMs": 16.669007274442038,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 71,
+      "triangles": 3574,
+      "points": 0
+    },
+    {
+      "t": 128.01066666666665,
+      "fps": 59.98533601732862,
+      "frameMs": 16.671067432046797,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 71,
+      "triangles": 3574,
+      "points": 0
+    },
+    {
+      "t": 129.00266666666664,
+      "fps": 60.003399561886546,
+      "frameMs": 16.665959659729893,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 73,
+      "triangles": 3790,
+      "points": 0
+    },
+    {
+      "t": 130.0053333333333,
+      "fps": 59.994529090932495,
+      "frameMs": 16.668472894954743,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 73,
+      "triangles": 3790,
+      "points": 0
+    },
+    {
+      "t": 131.00799999999998,
+      "fps": 63.400755258550184,
+      "frameMs": 16.62839418827379,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 73,
+      "triangles": 3790,
+      "points": 0
+    },
+    {
+      "t": 132.01066666666665,
+      "fps": 60.021047021836026,
+      "frameMs": 16.667271241137943,
+      "section": "S10",
+      "memory": {
+        "geometries": 439,
+        "textures": 71
+      },
+      "calls": 73,
+      "triangles": 3790,
+      "points": 0
+    },
+    {
+      "t": 133.00266666666664,
+      "fps": 60.00663941961956,
+      "frameMs": 16.66865506756305,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 134.0053333333333,
+      "fps": 59.99805276170668,
+      "frameMs": 16.66783496720763,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 135.00799999999998,
+      "fps": 59.97823357004155,
+      "frameMs": 16.672937439222114,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 136.01066666666665,
+      "fps": 59.880562056699475,
+      "frameMs": 16.70079637443245,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 137.00266666666664,
+      "fps": 60.02011202673224,
+      "frameMs": 16.663219197270813,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 138.0053333333333,
+      "fps": 59.96482944163333,
+      "frameMs": 16.676926720661154,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 68,
+      "triangles": 74166,
+      "points": 1273
+    },
+    {
+      "t": 139.00799999999998,
+      "fps": 60.01819306717148,
+      "frameMs": 16.66197938053313,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 140.01066666666665,
+      "fps": 59.99959663958881,
+      "frameMs": 16.666984949058936,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 141.00266666666664,
+      "fps": 60.024290362006056,
+      "frameMs": 16.660153458557993,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 142.0053333333333,
+      "fps": 60.01743653143116,
+      "frameMs": 16.663464130597966,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 143.00799999999998,
+      "fps": 60.00102704669942,
+      "frameMs": 16.66662008089145,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 144.01066666666665,
+      "fps": 59.99006523011994,
+      "frameMs": 16.669756890435387,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 72,
+      "triangles": 74278,
+      "points": 1273
+    },
+    {
+      "t": 145.00266666666664,
+      "fps": 60.01475215879418,
+      "frameMs": 16.662786589366764,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 25,
+      "triangles": 126328,
+      "points": 1682
+    },
+    {
+      "t": 146.0053333333333,
+      "fps": 59.994918394429504,
+      "frameMs": 16.66842850095636,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 25,
+      "triangles": 126328,
+      "points": 1682
+    },
+    {
+      "t": 147.00799999999998,
+      "fps": 60.07616522402988,
+      "frameMs": 16.656616669536284,
+      "section": "S11",
+      "memory": {
+        "geometries": 381,
+        "textures": 69
+      },
+      "calls": 25,
+      "triangles": 126328,
+      "points": 1682
+    },
+    {
+      "t": 148.01066666666665,
+      "fps": 59.42859599513133,
+      "frameMs": 16.846982412417965,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 472,
+      "points": 1688
+    },
+    {
+      "t": 149.00266666666664,
+      "fps": 60.040135480531504,
+      "frameMs": 16.67243628849553,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 1176,
+      "points": 1696
+    },
+    {
+      "t": 150.0053333333333,
+      "fps": 60.01872899200717,
+      "frameMs": 16.661948300773425,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 2584,
+      "points": 1712
+    },
+    {
+      "t": 151.00799999999998,
+      "fps": 60.035304712554385,
+      "frameMs": 16.658278219681243,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 5400,
+      "points": 1744
+    },
+    {
+      "t": 152.01066666666665,
+      "fps": 60.034442349581425,
+      "frameMs": 16.65794023607391,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 11032,
+      "points": 1808
+    },
+    {
+      "t": 153.00266666666664,
+      "fps": 59.99445568141711,
+      "frameMs": 16.66858946164453,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 22296,
+      "points": 1936
+    },
+    {
+      "t": 154.0053333333333,
+      "fps": 60.01977621377728,
+      "frameMs": 16.66418791792456,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 44824,
+      "points": 2192
+    },
+    {
+      "t": 155.00799999999998,
+      "fps": 59.98861533233843,
+      "frameMs": 16.67029123269497,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 89880,
+      "points": 2704
+    },
+    {
+      "t": 156.01066666666665,
+      "fps": 60.02568964301706,
+      "frameMs": 16.659841928050263,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 179992,
+      "points": 3728
+    },
+    {
+      "t": 157.00266666666664,
+      "fps": 60.362484350603026,
+      "frameMs": 16.656335238428984,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 360216,
+      "points": 5776
+    },
+    {
+      "t": 158.0053333333333,
+      "fps": 60.02032456873117,
+      "frameMs": 16.661952148644218,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 720664,
+      "points": 9872
+    },
+    {
+      "t": 159.00799999999998,
+      "fps": 59.995160087375496,
+      "frameMs": 16.668347195659315,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 1441560,
+      "points": 18064
+    },
+    {
+      "t": 160.01066666666665,
+      "fps": 59.994976687737534,
+      "frameMs": 16.668439031121714,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 1441560,
+      "points": 18064
+    },
+    {
+      "t": 161.00266666666664,
+      "fps": 60.27376517454227,
+      "frameMs": 16.666616109090327,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 48,
+      "triangles": 1441560,
+      "points": 18064
+    },
+    {
+      "t": 162.0053333333333,
+      "fps": 60.02327075904368,
+      "frameMs": 16.661052724595592,
+      "section": "S12",
+      "memory": {
+        "geometries": 366,
+        "textures": 62
+      },
+      "calls": 12,
+      "triangles": 2230,
+      "points": 0
+    },
+    {
+      "t": 163.00799999999998,
+      "fps": 59.38880610869613,
+      "frameMs": 19.076746526252684,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 38,
+      "triangles": 14370,
+      "points": 302
+    },
+    {
+      "t": 164.01066666666665,
+      "fps": 60.01521508672478,
+      "frameMs": 16.677736448060656,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 38,
+      "triangles": 14370,
+      "points": 302
+    },
+    {
+      "t": 165.00266666666664,
+      "fps": 60.0177468047646,
+      "frameMs": 16.662018086500968,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 48,
+      "triangles": 39696,
+      "points": 302
+    },
+    {
+      "t": 166.0053333333333,
+      "fps": 60.02278183258922,
+      "frameMs": 16.660532454018508,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 37,
+      "triangles": 39078,
+      "points": 614
+    },
+    {
+      "t": 167.00799999999998,
+      "fps": 60.01804609034432,
+      "frameMs": 16.662129429466155,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 32,
+      "triangles": 123382,
+      "points": 614
+    },
+    {
+      "t": 168.01066666666665,
+      "fps": 60.57921058590438,
+      "frameMs": 16.64380238698602,
+      "section": "S13",
+      "memory": {
+        "geometries": 356,
+        "textures": 60
+      },
+      "calls": 32,
+      "triangles": 123382,
+      "points": 614
+    },
+    {
+      "t": 169.00266666666664,
+      "fps": 60.0086645983951,
+      "frameMs": 16.665696941018204,
+      "section": "S13",
+      "memory": {
+        "geometries": 357,
+        "textures": 62
+      },
+      "calls": 44,
+      "triangles": 124582,
+      "points": 614
+    },
+    {
+      "t": 170.0053333333333,
+      "fps": 60.05201454909556,
+      "frameMs": 16.693526007074855,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 58,
+      "triangles": 125306,
+      "points": 711
+    },
+    {
+      "t": 171.00799999999998,
+      "fps": 59.972940025560085,
+      "frameMs": 16.67471411171383,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 39,
+      "triangles": 116890,
+      "points": 864
+    },
+    {
+      "t": 172.01066666666665,
+      "fps": 59.99733403091494,
+      "frameMs": 16.66762978150252,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 42,
+      "triangles": 116896,
+      "points": 864
+    },
+    {
+      "t": 173.00266666666664,
+      "fps": 59.988368273926255,
+      "frameMs": 16.67056337753677,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 71,
+      "triangles": 116912,
+      "points": 864
+    },
+    {
+      "t": 174.0053333333333,
+      "fps": 59.99211739508886,
+      "frameMs": 16.66908033994296,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 110,
+      "triangles": 2528,
+      "points": 813
+    },
+    {
+      "t": 175.00799999999998,
+      "fps": 60.00801962462356,
+      "frameMs": 16.66466012666848,
+      "section": "S13",
+      "memory": {
+        "geometries": 359,
+        "textures": 64
+      },
+      "calls": 103,
+      "triangles": 1094,
+      "points": 813
+    },
+    {
+      "t": 176.01066666666665,
+      "fps": 60.00818161875572,
+      "frameMs": 16.664725661328113,
+      "section": "S13",
+      "memory": {
+        "geometries": 360,
+        "textures": 64
+      },
+      "calls": 112,
+      "triangles": 978,
+      "points": 813
+    },
+    {
+      "t": 177.00266666666664,
+      "fps": 60.02296412703329,
+      "frameMs": 16.66057700827064,
+      "section": "S13",
+      "memory": {
+        "geometries": 360,
+        "textures": 64
+      },
+      "calls": 112,
+      "triangles": 978,
+      "points": 813
+    },
+    {
+      "t": 178.0053333333333,
+      "fps": 59.48094475186305,
+      "frameMs": 17.048862130566047,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 43,
+      "triangles": 5688,
+      "points": 321
+    },
+    {
+      "t": 179.00799999999998,
+      "fps": 59.96818952961843,
+      "frameMs": 16.681823611660406,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 71,
+      "triangles": 50838,
+      "points": 321
+    },
+    {
+      "t": 180.01066666666665,
+      "fps": 60.02883845131449,
+      "frameMs": 16.65956888462023,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 76,
+      "triangles": 94794,
+      "points": 321
+    },
+    {
+      "t": 181.00266666666664,
+      "fps": 60.03489402196015,
+      "frameMs": 16.65783151569264,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 94,
+      "triangles": 146238,
+      "points": 320
+    },
+    {
+      "t": 182.0053333333333,
+      "fps": 60.275318648877786,
+      "frameMs": 16.646111284084608,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 117,
+      "triangles": 187420,
+      "points": 320
+    },
+    {
+      "t": 183.00799999999998,
+      "fps": 60.00813978172749,
+      "frameMs": 16.66498497656204,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 128,
+      "triangles": 207666,
+      "points": 320
+    },
+    {
+      "t": 184.01066666666665,
+      "fps": 59.98497810679038,
+      "frameMs": 16.671323810393602,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 191,
+      "triangles": 210628,
+      "points": 320
+    },
+    {
+      "t": 185.00266666666664,
+      "fps": 60.01994007803546,
+      "frameMs": 16.662030557363657,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 27,
+      "triangles": 7126,
+      "points": 159
+    },
+    {
+      "t": 186.0053333333333,
+      "fps": 60.000247729462714,
+      "frameMs": 16.666951825392513,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 27,
+      "triangles": 7894,
+      "points": 159
+    },
+    {
+      "t": 187.00799999999998,
+      "fps": 60.01890842488679,
+      "frameMs": 16.661677611613655,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 27,
+      "triangles": 7894,
+      "points": 159
+    },
+    {
+      "t": 188.01066666666665,
+      "fps": 60.0015950981171,
+      "frameMs": 16.666479219209375,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 12,
+      "triangles": 24,
+      "points": 0
+    },
+    {
+      "t": 189.00266666666664,
+      "fps": 60.028129648446566,
+      "frameMs": 16.659088836491684,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 12,
+      "triangles": 24,
+      "points": 0
+    },
+    {
+      "t": 190.0053333333333,
+      "fps": 60.365497794335084,
+      "frameMs": 16.654921617280426,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 32,
+      "triangles": 24,
+      "points": 744
+    },
+    {
+      "t": 191.00799999999998,
+      "fps": 60.004307908161834,
+      "frameMs": 16.666283288237818,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 42,
+      "triangles": 2072,
+      "points": 745
+    },
+    {
+      "t": 192.01066666666665,
+      "fps": 59.98756176997142,
+      "frameMs": 16.67036857404808,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 42,
+      "triangles": 2072,
+      "points": 745
+    },
+    {
+      "t": 193.00266666666664,
+      "fps": 60.03594808507614,
+      "frameMs": 16.65698606087303,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 42,
+      "triangles": 2072,
+      "points": 745
+    },
+    {
+      "t": 194.0053333333333,
+      "fps": 59.99776316900389,
+      "frameMs": 16.66766992061395,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 42,
+      "triangles": 2072,
+      "points": 745
+    },
+    {
+      "t": 195.00799999999998,
+      "fps": 60.01413092770939,
+      "frameMs": 16.66306530333725,
+      "section": "S14",
+      "memory": {
+        "geometries": 242,
+        "textures": 32
+      },
+      "calls": 42,
+      "triangles": 2072,
+      "points": 745
+    },
+    {
+      "t": 196.01066666666665,
+      "fps": 60.01609526179672,
+      "frameMs": 16.66247056585234,
+      "section": "S14",
+      "memory": {
+        "geometries": 244,
+        "textures": 32
+      },
+      "calls": 44,
+      "triangles": 2072,
+      "points": 754
+    },
+    {
+      "t": 197.00266666666664,
+      "fps": 59.990639914772956,
+      "frameMs": 16.66963461495156,
+      "section": "S14",
+      "memory": {
+        "geometries": 244,
+        "textures": 32
+      },
+      "calls": 44,
+      "triangles": 2072,
+      "points": 754
+    },
+    {
+      "t": 198.0053333333333,
+      "fps": 60.01524206948042,
+      "frameMs": 16.662762355844944,
+      "section": "S14",
+      "memory": {
+        "geometries": 244,
+        "textures": 32
+      },
+      "calls": 34,
+      "triangles": 24,
+      "points": 745
+    },
+    {
+      "t": 199.00799999999998,
+      "fps": 60.43915778153182,
+      "frameMs": 16.6602754543186,
+      "section": "S15",
+      "memory": {
+        "geometries": 79,
+        "textures": 12
+      },
+      "calls": 93,
+      "triangles": 34338,
+      "points": 65816
+    },
+    {
+      "t": 200.01066666666665,
+      "fps": 60.00487757967761,
+      "frameMs": 16.666374313236947,
+      "section": "S15",
+      "memory": {
+        "geometries": 91,
+        "textures": 12
+      },
+      "calls": 91,
+      "triangles": 39014,
+      "points": 16988
+    },
+    {
+      "t": 201.00266666666664,
+      "fps": 60.019191988563236,
+      "frameMs": 16.661802360202355,
+      "section": "S15",
+      "memory": {
+        "geometries": 97,
+        "textures": 12
+      },
+      "calls": 70,
+      "triangles": 33422,
+      "points": 4506
+    },
+    {
+      "t": 202.0053333333333,
+      "fps": 60.03199120220023,
+      "frameMs": 16.658121273067135,
+      "section": "S15",
+      "memory": {
+        "geometries": 107,
+        "textures": 12
+      },
+      "calls": 69,
+      "triangles": 34294,
+      "points": 1426
+    },
+    {
+      "t": 203.00799999999998,
+      "fps": 60.02304855652513,
+      "frameMs": 16.660612892500893,
+      "section": "S15",
+      "memory": {
+        "geometries": 107,
+        "textures": 12
+      },
+      "calls": 59,
+      "triangles": 33390,
+      "points": 358
+    },
+    {
+      "t": 204,
+      "fps": 60.013296361000286,
+      "frameMs": 16.663245428776623,
+      "section": "S15",
+      "memory": {
+        "geometries": 107,
+        "textures": 12
+      },
+      "calls": 52,
+      "triangles": 31554,
+      "points": 262
+    },
+    {
+      "t": 205.00266666666664,
+      "fps": 60.073975584339095,
+      "frameMs": 16.65999484594397,
+      "section": "S15",
+      "memory": {
+        "geometries": 107,
+        "textures": 12
+      },
+      "calls": 44,
+      "triangles": 28290,
+      "points": 238
+    },
+    {
+      "t": 206.0053333333333,
+      "fps": 59.98648489980767,
+      "frameMs": 16.6711369531227,
+      "section": "S15",
+      "memory": {
+        "geometries": 107,
+        "textures": 12
+      },
+      "calls": 32,
+      "triangles": 4412,
+      "points": 2
+    },
+    {
+      "t": 207.00799999999998,
+      "fps": 59.995125650993714,
+      "frameMs": 16.669079749387027,
+      "section": "S15",
+      "memory": {
+        "geometries": 109,
+        "textures": 12
+      },
+      "calls": 26,
+      "triangles": 2760,
+      "points": 0
+    },
+    {
+      "t": 208,
+      "fps": 59.9937492448124,
+      "frameMs": 16.668604478033615,
+      "section": "S15",
+      "memory": {
+        "geometries": 109,
+        "textures": 12
+      },
+      "calls": 11,
+      "triangles": 22,
+      "points": 0
+    },
+    {
+      "t": 209.00266666666664,
+      "fps": 60.011131946198546,
+      "frameMs": 16.663761239684337,
+      "section": "S15",
+      "memory": {
+        "geometries": 109,
+        "textures": 12
+      },
+      "calls": 11,
+      "triangles": 22,
+      "points": 0
+    },
+    {
+      "t": 210.0053333333333,
+      "fps": 60.028010241959365,
+      "frameMs": 16.65910128680339,
+      "section": "S15",
+      "memory": {
+        "geometries": 109,
+        "textures": 12
+      },
+      "calls": 11,
+      "triangles": 22,
+      "points": 0
+    },
+    {
+      "t": 211.00799999999998,
+      "fps": 59.98849939318168,
+      "frameMs": 16.67013350048839,
+      "section": "S15",
+      "memory": {
+        "geometries": 109,
+        "textures": 12
+      },
+      "calls": 11,
+      "triangles": 22,
+      "points": 0
+    }
+  ]
+}

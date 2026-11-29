@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "fdcId": 169228,
+  "food": {
+    "fdcId": 169228,
+    "ndbNumber": 11209,
+    "description": "Eggplant, raw",
+    "scientificName": "Solanum melongena",
+    "dataType": "SR Legacy",
+    "foodClass": "FinalFood",
+    "publicationDate": "2019-04-01",
+    "basis": "per_100_g_edible_portion"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "apiUrl": "https://api.nal.usda.gov/fdc/v1/food/169228?api_key=DEMO_KEY",
+    "webUrl": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+    "accessedOn": "2026-11-24",
+    "authentication": "USDA_API_KEY or FDC_API_KEY environment variable; DEMO_KEY fallback",
+    "responseSha256": "1516be0a721d0947b8ebb4296904e0a12cae3b0db4ac6616aca9b71959f06695"
+  },
+  "nutrients": [
+    {
+      "nutrientId": 1008,
+      "nutrientNumber": "208",
+      "foodNutrientId": 1425487,
+      "name": "Energy",
+      "amount": 25.0,
+      "unit": "kcal",
+      "basis": "per_100_g",
+      "role": "energy; not a mass component",
+      "derivationCode": "NC",
+      "sourceCode": "4",
+      "dataPoints": 0
+    },
+    {
+      "nutrientId": 1051,
+      "nutrientNumber": "255",
+      "foodNutrientId": 1425490,
+      "name": "Water",
+      "amount": 92.3,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "mutually exclusive proximate mass component",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 1,
+      "min": 90.8,
+      "max": 93.5
+    },
+    {
+      "nutrientId": 1003,
+      "nutrientNumber": "203",
+      "foodNutrientId": 1425504,
+      "name": "Protein",
+      "amount": 0.98,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "mutually exclusive proximate mass component",
+      "derivationCode": "JO",
+      "sourceCode": "11",
+      "dataPoints": 7,
+      "min": 0.82,
+      "max": 1.1
+    },
+    {
+      "nutrientId": 1004,
+      "nutrientNumber": "204",
+      "foodNutrientId": 1425485,
+      "name": "Total lipid (fat)",
+      "amount": 0.18,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "mutually exclusive proximate mass component",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 6,
+      "min": 0.1,
+      "max": 0.3
+    },
+    {
+      "nutrientId": 1007,
+      "nutrientNumber": "207",
+      "foodNutrientId": 1425505,
+      "name": "Ash",
+      "amount": 0.66,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "mutually exclusive proximate mass component",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 0.45,
+      "max": 1.1
+    },
+    {
+      "nutrientId": 1005,
+      "nutrientNumber": "205",
+      "foodNutrientId": 1425486,
+      "name": "Carbohydrate, by difference",
+      "amount": 5.88,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "mutually exclusive proximate mass component; includes fiber and sugars",
+      "derivationCode": "NC",
+      "sourceCode": "4",
+      "dataPoints": 0
+    },
+    {
+      "nutrientId": 1079,
+      "nutrientNumber": "291",
+      "foodNutrientId": 1425494,
+      "name": "Fiber, total dietary",
+      "amount": 3.0,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "informational subset of carbohydrate; not an additional Sankey flow",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 6,
+      "min": 2.2,
+      "max": 3.8
+    },
+    {
+      "nutrientId": 2000,
+      "nutrientNumber": "269",
+      "foodNutrientId": 1425481,
+      "name": "Total Sugars",
+      "amount": 3.53,
+      "unit": "g",
+      "basis": "per_100_g",
+      "role": "informational subset of carbohydrate; not an additional Sankey flow",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 1
+    },
+    {
+      "nutrientId": 1087,
+      "nutrientNumber": "301",
+      "foodNutrientId": 1425482,
+      "name": "Calcium, Ca",
+      "amount": 9.0,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 7.0,
+      "max": 10.0
+    },
+    {
+      "nutrientId": 1089,
+      "nutrientNumber": "303",
+      "foodNutrientId": 1425495,
+      "name": "Iron, Fe",
+      "amount": 0.23,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 0.17,
+      "max": 0.27
+    },
+    {
+      "nutrientId": 1090,
+      "nutrientNumber": "304",
+      "foodNutrientId": 1425496,
+      "name": "Magnesium, Mg",
+      "amount": 14.0,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 1,
+      "min": 12.0,
+      "max": 15.0
+    },
+    {
+      "nutrientId": 1091,
+      "nutrientNumber": "305",
+      "foodNutrientId": 1425497,
+      "name": "Phosphorus, P",
+      "amount": 24.0,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 21.0,
+      "max": 28.0
+    },
+    {
+      "nutrientId": 1092,
+      "nutrientNumber": "306",
+      "foodNutrientId": 1425483,
+      "name": "Potassium, K",
+      "amount": 229.0,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 201.0,
+      "max": 259.0
+    },
+    {
+      "nutrientId": 1093,
+      "nutrientNumber": "307",
+      "foodNutrientId": 1425498,
+      "name": "Sodium, Na",
+      "amount": 2.0,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 7,
+      "min": 1.0,
+      "max": 3.0
+    },
+    {
+      "nutrientId": 1095,
+      "nutrientNumber": "309",
+      "foodNutrientId": 1425484,
+      "name": "Zinc, Zn",
+      "amount": 0.16,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 1,
+      "min": 0.11,
+      "max": 0.23
+    },
+    {
+      "nutrientId": 1101,
+      "nutrientNumber": "315",
+      "foodNutrientId": 1425500,
+      "name": "Manganese, Mn",
+      "amount": 0.232,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "JA",
+      "sourceCode": "6",
+      "dataPoints": 9,
+      "min": 0.086,
+      "max": 0.956
+    },
+    {
+      "nutrientId": 1162,
+      "nutrientNumber": "401",
+      "foodNutrientId": 1425424,
+      "name": "Vitamin C, total ascorbic acid",
+      "amount": 2.2,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 1.4,
+      "max": 3.2
+    },
+    {
+      "nutrientId": 1165,
+      "nutrientNumber": "404",
+      "foodNutrientId": 1425426,
+      "name": "Thiamin",
+      "amount": 0.039,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 0.026,
+      "max": 0.05
+    },
+    {
+      "nutrientId": 1166,
+      "nutrientNumber": "405",
+      "foodNutrientId": 1425427,
+      "name": "Riboflavin",
+      "amount": 0.037,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 0.03,
+      "max": 0.05
+    },
+    {
+      "nutrientId": 1167,
+      "nutrientNumber": "406",
+      "foodNutrientId": 1425423,
+      "name": "Niacin",
+      "amount": 0.649,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 0.55,
+      "max": 0.803
+    },
+    {
+      "nutrientId": 1175,
+      "nutrientNumber": "415",
+      "foodNutrientId": 1425510,
+      "name": "Vitamin B-6",
+      "amount": 0.084,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 0.074,
+      "max": 0.097
+    },
+    {
+      "nutrientId": 1177,
+      "nutrientNumber": "417",
+      "foodNutrientId": 1425428,
+      "name": "Folate, total",
+      "amount": 22.0,
+      "unit": "µg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": null,
+      "sourceCode": null,
+      "dataPoints": 6,
+      "min": 13.0,
+      "max": 27.0
+    },
+    {
+      "nutrientId": 1180,
+      "nutrientNumber": "421",
+      "foodNutrientId": 1425445,
+      "name": "Choline, total",
+      "amount": 6.9,
+      "unit": "mg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "BFSN",
+      "sourceCode": "4",
+      "dataPoints": 0
+    },
+    {
+      "nutrientId": 1106,
+      "nutrientNumber": "320",
+      "foodNutrientId": 1425442,
+      "name": "Vitamin A, RAE",
+      "amount": 1.0,
+      "unit": "µg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "NC",
+      "sourceCode": "4",
+      "dataPoints": 0
+    },
+    {
+      "nutrientId": 1185,
+      "nutrientNumber": "430",
+      "foodNutrientId": 1425425,
+      "name": "Vitamin K (phylloquinone)",
+      "amount": 3.5,
+      "unit": "µg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "BFPN",
+      "sourceCode": "4",
+      "dataPoints": 0
+    },
+    {
+      "nutrientId": 1123,
+      "nutrientNumber": "338",
+      "foodNutrientId": 1425480,
+      "name": "Lutein + zeaxanthin",
+      "amount": 36.0,
+      "unit": "µg",
+      "basis": "per_100_g",
+      "role": "informational; already contained in proximate mass",
+      "derivationCode": "A",
+      "sourceCode": "1",
+      "dataPoints": 1
+    }
+  ],
+  "sankey": {
+    "sourceNode": {
+      "id": "eggplant-100g",
+      "label": "Eggplant, raw — 100 g",
+      "kind": "source"
+    },
+    "nodes": [
+      {
+        "id": "eggplant-100g",
+        "label": "Eggplant, raw — 100 g",
+        "kind": "source"
+      },
+      {
+        "id": "nutrient-1051",
+        "label": "Water",
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1003",
+        "label": "Protein",
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1004",
+        "label": "Total lipid (fat)",
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1007",
+        "label": "Ash",
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1005",
+        "label": "Carbohydrate, by difference",
+        "kind": "mass_component"
+      },
+      {
+        "id": "remainder",
+        "label": "Reconciliation remainder",
+        "kind": "remainder"
+      }
+    ],
+    "flows": [
+      {
+        "id": "nutrient-1051",
+        "label": "Water",
+        "value": 92.3,
+        "unit": "g",
+        "nutrientId": 1051,
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1003",
+        "label": "Protein",
+        "value": 0.98,
+        "unit": "g",
+        "nutrientId": 1003,
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1004",
+        "label": "Total lipid (fat)",
+        "value": 0.18,
+        "unit": "g",
+        "nutrientId": 1004,
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1007",
+        "label": "Ash",
+        "value": 0.66,
+        "unit": "g",
+        "nutrientId": 1007,
+        "kind": "mass_component"
+      },
+      {
+        "id": "nutrient-1005",
+        "label": "Carbohydrate, by difference",
+        "value": 5.88,
+        "unit": "g",
+        "nutrientId": 1005,
+        "kind": "mass_component"
+      },
+      {
+        "id": "remainder",
+        "label": "Reconciliation remainder",
+        "value": 0.0,
+        "unit": "g",
+        "nutrientId": null,
+        "kind": "remainder"
+      }
+    ],
+    "links": [
+      {
+        "source": "eggplant-100g",
+        "target": "nutrient-1051",
+        "value": 92.3,
+        "unit": "g"
+      },
+      {
+        "source": "eggplant-100g",
+        "target": "nutrient-1003",
+        "value": 0.98,
+        "unit": "g"
+      },
+      {
+        "source": "eggplant-100g",
+        "target": "nutrient-1004",
+        "value": 0.18,
+        "unit": "g"
+      },
+      {
+        "source": "eggplant-100g",
+        "target": "nutrient-1007",
+        "value": 0.66,
+        "unit": "g"
+      },
+      {
+        "source": "eggplant-100g",
+        "target": "nutrient-1005",
+        "value": 5.88,
+        "unit": "g"
+      },
+      {
+        "source": "eggplant-100g",
+        "target": "remainder",
+        "value": 0.0,
+        "unit": "g"
+      }
+    ],
+    "sourceTotal": 100.0,
+    "targetTotal": 100.0,
+    "unit": "g",
+    "balanceExact": true,
+    "method": "Water + protein + total lipid + ash + carbohydrate by difference + 100 g reconciliation remainder. These are the non-overlapping USDA proximate components. Fiber and sugars are subsets of carbohydrate; vitamins, minerals, and energy are not additional mass flows."
+  }
+}

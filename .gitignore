@@ -1,0 +1,12 @@
+node_modules/
+dist/
+render/
+playwright-report/
+test-results/
+coverage/
+.venv/
+*.log
+*.zip
+.DS_Store
+Mili - world.execute (me) ;.mp3
+docs/screenshots/

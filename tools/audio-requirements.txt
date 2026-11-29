@@ -1,0 +1,2 @@
+# Core analysis only; ffmpeg/ffprobe are external system dependencies.
+numpy>=1.26,<3

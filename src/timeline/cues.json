@@ -1,0 +1,2937 @@
+{
+  "schema_version": 1,
+  "title": "world.execute(me);",
+  "artist": "Mili",
+  "duration": 211.94449,
+  "bpm": 129.851,
+  "beats": [
+    0.16254,
+    0.626939,
+    1.091338,
+    1.555737,
+    2.020136,
+    2.484535,
+    2.925714,
+    3.390113,
+    3.854512,
+    4.318912,
+    4.783311,
+    5.24771,
+    5.688889,
+    6.176508,
+    6.617687,
+    7.082086,
+    7.546485,
+    8.010884,
+    8.475283,
+    8.939683,
+    9.404082,
+    9.845261,
+    10.33288,
+    10.774059,
+    11.238458,
+    11.702857,
+    12.167256,
+    12.631655,
+    13.096054,
+    13.560454,
+    14.001633,
+    14.489252,
+    14.930431,
+    15.39483,
+    15.859229,
+    16.323628,
+    16.788027,
+    17.252426,
+    17.693605,
+    18.158005,
+    18.622404,
+    19.086803,
+    19.551202,
+    20.015601,
+    20.48,
+    20.944399,
+    21.408798,
+    21.849977,
+    22.314376,
+    22.778776,
+    23.243175,
+    23.707574,
+    24.171973,
+    24.636372,
+    25.100771,
+    25.56517,
+    26.029569,
+    26.470748,
+    26.935147,
+    27.399546,
+    27.863946,
+    28.328345,
+    28.792744,
+    29.257143,
+    29.721542,
+    30.185941,
+    30.62712,
+    31.091519,
+    31.555918,
+    32.020317,
+    32.484717,
+    32.949116,
+    33.413515,
+    33.877914,
+    34.342313,
+    34.783492,
+    35.247891,
+    35.71229,
+    36.176689,
+    36.617868,
+    37.082268,
+    37.569887,
+    38.034286,
+    38.475465,
+    38.939864,
+    39.404263,
+    39.868662,
+    40.333061,
+    40.79746,
+    41.238639,
+    41.726259,
+    42.167438,
+    42.631837,
+    43.096236,
+    43.560635,
+    44.025034,
+    44.489433,
+    44.953832,
+    45.418231,
+    45.88263,
+    46.32381,
+    46.788209,
+    47.252608,
+    47.717007,
+    48.181406,
+    48.622585,
+    49.110204,
+    49.551383,
+    50.015782,
+    50.480181,
+    50.94458,
+    51.40898,
+    51.873379,
+    52.337778,
+    52.802177,
+    53.266576,
+    53.730975,
+    54.195374,
+    54.659773,
+    55.100952,
+    55.565351,
+    56.029751,
+    56.49415,
+    56.935329,
+    57.446168,
+    57.864127,
+    58.328526,
+    58.816145,
+    59.257324,
+    59.721723,
+    60.209342,
+    60.650522,
+    61.114921,
+    61.57932,
+    62.043719,
+    62.508118,
+    62.949297,
+    63.413696,
+    63.901315,
+    64.342494,
+    64.806893,
+    65.271293,
+    65.735692,
+    66.200091,
+    66.66449,
+    67.105669,
+    67.593288,
+    68.034467,
+    68.498866,
+    68.963265,
+    69.427664,
+    69.868844,
+    70.333243,
+    70.797642,
+    71.262041,
+    71.70322,
+    72.190839,
+    72.655238,
+    73.119637,
+    73.584036,
+    74.071655,
+    74.536054,
+    74.977234,
+    75.418413,
+    75.882812,
+    76.370431,
+    76.83483,
+    77.299229,
+    77.717188,
+    78.228027,
+    78.692426,
+    79.156825,
+    79.574785,
+    80.039184,
+    80.503583,
+    80.967982,
+    81.409161,
+    81.89678,
+    82.337959,
+    82.872018,
+    83.266757,
+    83.777596,
+    84.241995,
+    84.706395,
+    85.124354,
+    85.611973,
+    86.076372,
+    86.540771,
+    87.00517,
+    87.469569,
+    87.933968,
+    88.398367,
+    88.816327,
+    89.303946,
+    89.791565,
+    90.232744,
+    90.697143,
+    91.161542,
+    91.579501,
+    92.09034,
+    92.508299,
+    93.019138,
+    93.483537,
+    93.971156,
+    94.365896,
+    94.853515,
+    95.317914,
+    95.782313,
+    96.246712,
+    96.711111,
+    97.17551,
+    97.639909,
+    98.104308,
+    98.545488,
+    99.033107,
+    99.474286,
+    99.892245,
+    100.403084,
+    100.867483,
+    101.331882,
+    101.796281,
+    102.26068,
+    102.725079,
+    103.189478,
+    103.607438,
+    104.048617,
+    104.513016,
+    105.023855,
+    105.488254,
+    105.952653,
+    106.417052,
+    106.881451,
+    107.34585,
+    107.810249,
+    108.274649,
+    108.669388,
+    109.133787,
+    109.598186,
+    110.132245,
+    110.573424,
+    111.037823,
+    111.502222,
+    111.966621,
+    112.43102,
+    112.8722,
+    113.336599,
+    113.800998,
+    114.265397,
+    114.729796,
+    115.194195,
+    115.658594,
+    116.122993,
+    116.587392,
+    117.051791,
+    117.492971,
+    117.95737,
+    118.421769,
+    118.886168,
+    119.350567,
+    119.814966,
+    120.279365,
+    120.743764,
+    121.208163,
+    121.672562,
+    122.113741,
+    122.578141,
+    123.04254,
+    123.506939,
+    123.971338,
+    124.435737,
+    124.900136,
+    125.364535,
+    125.828934,
+    126.293333,
+    126.757732,
+    127.198912,
+    127.686531,
+    128.12771,
+    128.592109,
+    129.056508,
+    129.520907,
+    129.985306,
+    130.449705,
+    130.914104,
+    131.355283,
+    131.819683,
+    132.284082,
+    132.748481,
+    133.21288,
+    133.677279,
+    134.141678,
+    134.606077,
+    135.070476,
+    135.534875,
+    135.976054,
+    136.440454,
+    136.904853,
+    137.369252,
+    137.833651,
+    138.29805,
+    138.762449,
+    139.226848,
+    139.691247,
+    140.155646,
+    140.596825,
+    141.061224,
+    141.525624,
+    141.990023,
+    142.454422,
+    142.918821,
+    143.38322,
+    143.847619,
+    144.312018,
+    144.776417,
+    145.217596,
+    145.681995,
+    146.146395,
+    146.610794,
+    147.075193,
+    147.539592,
+    148.003991,
+    148.46839,
+    148.932789,
+    149.397188,
+    149.838367,
+    150.302766,
+    150.767166,
+    151.231565,
+    151.695964,
+    152.160363,
+    152.624762,
+    153.089161,
+    153.55356,
+    153.994739,
+    154.482358,
+    154.923537,
+    155.387937,
+    155.852336,
+    156.316735,
+    156.781134,
+    157.245533,
+    157.709932,
+    158.151111,
+    158.61551,
+    159.103129,
+    159.544308,
+    160.008707,
+    160.473107,
+    160.937506,
+    161.401905,
+    161.843084,
+    162.330703,
+    162.795102,
+    163.236281,
+    163.70068,
+    164.165079,
+    164.629478,
+    165.093878,
+    165.558277,
+    166.022676,
+    166.487075,
+    166.928254,
+    167.415873,
+    167.857052,
+    168.321451,
+    168.78585,
+    169.250249,
+    169.714649,
+    170.179048,
+    170.643447,
+    171.107846,
+    171.572245,
+    172.036644,
+    172.501043,
+    172.942222,
+    173.429841,
+    173.87102,
+    174.33542,
+    174.799819,
+    175.264218,
+    175.728617,
+    176.193016,
+    176.657415,
+    177.121814,
+    177.562993,
+    178.027392,
+    178.491791,
+    178.95619,
+    179.42059,
+    179.884989,
+    180.349388,
+    180.813787,
+    181.278186,
+    181.742585,
+    182.206984,
+    182.648163,
+    183.112562,
+    183.576961,
+    184.041361,
+    184.50576,
+    184.970159,
+    185.434558,
+    185.898957,
+    186.363356,
+    186.804535,
+    187.268934,
+    187.733333,
+    188.197732,
+    188.662132,
+    189.126531,
+    189.59093,
+    190.055329,
+    190.473288,
+    190.984127,
+    191.425306,
+    191.889705,
+    192.354104,
+    192.818503,
+    193.282902,
+    193.747302,
+    194.258141,
+    194.6761,
+    195.186939,
+    195.604898,
+    196.046077,
+    196.510476,
+    197.021315,
+    197.439274,
+    197.950113,
+    198.368073,
+    198.878912,
+    199.296871,
+    199.76127,
+    200.225669,
+    200.713288,
+    201.131247,
+    201.642086,
+    202.060045,
+    202.570884,
+    202.988844,
+    203.499683,
+    203.917642,
+    204.405261,
+    204.84644,
+    205.334059,
+    205.752018,
+    206.193197,
+    206.727256,
+    207.145215,
+    207.609615,
+    208.074014,
+    208.538413,
+    209.002812,
+    209.467211,
+    209.90839,
+    210.372789,
+    210.837188,
+    211.301587,
+    211.765986
+  ],
+  "downbeats": [
+    0.16254,
+    2.020136,
+    3.854512,
+    5.688889,
+    7.546485,
+    9.404082,
+    11.238458,
+    13.096054,
+    14.930431,
+    16.788027,
+    18.622404,
+    20.48,
+    22.314376,
+    24.171973,
+    26.029569,
+    27.863946,
+    29.721542,
+    31.555918,
+    33.413515,
+    35.247891,
+    37.082268,
+    38.939864,
+    40.79746,
+    42.631837,
+    44.489433,
+    46.32381,
+    48.181406,
+    50.015782,
+    51.873379,
+    53.730975,
+    55.565351,
+    57.446168,
+    59.257324,
+    61.114921,
+    62.949297,
+    64.806893,
+    66.66449,
+    68.498866,
+    70.333243,
+    72.190839,
+    74.071655,
+    75.882812,
+    77.717188,
+    79.574785,
+    81.409161,
+    83.266757,
+    85.124354,
+    87.00517,
+    88.816327,
+    90.697143,
+    92.508299,
+    94.365896,
+    96.246712,
+    98.104308,
+    99.892245,
+    101.796281,
+    103.607438,
+    105.488254,
+    107.34585,
+    109.133787,
+    111.037823,
+    112.8722,
+    114.729796,
+    116.587392,
+    118.421769,
+    120.279365,
+    122.113741,
+    123.971338,
+    125.828934,
+    127.686531,
+    129.520907,
+    131.355283,
+    133.21288,
+    135.070476,
+    136.904853,
+    138.762449,
+    140.596825,
+    142.454422,
+    144.312018,
+    146.146395,
+    148.003991,
+    149.838367,
+    151.695964,
+    153.55356,
+    155.387937,
+    157.245533,
+    159.103129,
+    160.937506,
+    162.795102,
+    164.629478,
+    166.487075,
+    168.321451,
+    170.179048,
+    172.036644,
+    173.87102,
+    175.728617,
+    177.562993,
+    179.42059,
+    181.278186,
+    183.112562,
+    184.970159,
+    186.804535,
+    188.662132,
+    190.473288,
+    192.354104,
+    194.258141,
+    196.046077,
+    197.950113,
+    199.76127,
+    201.642086,
+    203.499683,
+    205.334059,
+    207.145215,
+    209.002812,
+    210.837188
+  ],
+  "sections": [
+    {
+      "id": "S01",
+      "title": "BOOT",
+      "start": 0.0,
+      "end": 11.12,
+      "lineStart": 1,
+      "lineEnd": 6,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S02",
+      "title": "TITLE",
+      "start": 11.12,
+      "end": 29.65,
+      "lineStart": 7,
+      "lineEnd": 8,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S03",
+      "title": "DEFINITIONS",
+      "start": 29.65,
+      "end": 44.32,
+      "lineStart": 9,
+      "lineEnd": 16,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S04",
+      "title": "ELECTRICITY AND TIME",
+      "start": 44.32,
+      "end": 59.22,
+      "lineStart": 17,
+      "lineEnd": 24,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S05",
+      "title": "CHORUS 1",
+      "start": 59.22,
+      "end": 74.08,
+      "lineStart": 25,
+      "lineEnd": 32,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S06",
+      "title": "EVERYTHING IS A POINT",
+      "start": 74.08,
+      "end": 88.95,
+      "lineStart": 33,
+      "lineEnd": 40,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S07",
+      "title": "SWAP",
+      "start": 88.95,
+      "end": 103.4,
+      "lineStart": 41,
+      "lineEnd": 48,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S08",
+      "title": "VIBRATION / ISOLATION",
+      "start": 103.4,
+      "end": 118.34,
+      "lineStart": 49,
+      "lineEnd": 58,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S09",
+      "title": "FRAGMENTS",
+      "start": 118.34,
+      "end": 125.68,
+      "lineStart": 59,
+      "lineEnd": 62,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S10",
+      "title": "ILLEGAL ARGUMENTS",
+      "start": 125.68,
+      "end": 132.2,
+      "lineStart": 63,
+      "lineEnd": 64,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S11",
+      "title": "CRASH",
+      "start": 132.2,
+      "end": 147.980771,
+      "lineStart": 65,
+      "lineEnd": 65,
+      "confidence": "low",
+      "method": "L64 release; crash fills the measured post-L64/pre-L65 gap"
+    },
+    {
+      "id": "S12",
+      "title": "EXECUTION",
+      "start": 147.980771,
+      "end": 162.94,
+      "lineStart": 65,
+      "lineEnd": 69,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S13",
+      "title": "DARK CHORUS",
+      "start": 162.94,
+      "end": 177.71,
+      "lineStart": 70,
+      "lineEnd": 77,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S14",
+      "title": "LOVE",
+      "start": 177.71,
+      "end": 198.04,
+      "lineStart": 78,
+      "lineEnd": 85,
+      "confidence": "moderate",
+      "method": "reviewed lyric/section boundary"
+    },
+    {
+      "id": "S15",
+      "title": "SHUTDOWN",
+      "start": 198.04,
+      "end": 211.94449,
+      "lineStart": 86,
+      "lineEnd": 86,
+      "confidence": "moderate",
+      "method": "Eight-second reverse boot leads into L86 EXECUTION"
+    }
+  ],
+  "lyrics": [
+    {
+      "line": 1,
+      "text": "Switch on the power line",
+      "start": 0.12,
+      "end": 1.76,
+      "section": "S01",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.1912
+    },
+    {
+      "line": 2,
+      "text": "Remember to put on PROTECTION",
+      "start": 1.83,
+      "end": 3.8,
+      "section": "S01",
+      "keywords": [
+        {
+          "text": "PROTECTION",
+          "start": 3.163854,
+          "end": 3.8,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 3,
+      "text": "Lay down your pieces",
+      "start": 3.87,
+      "end": 5.38,
+      "section": "S01",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 4,
+      "text": "And let's begin OBJECT CREATION",
+      "start": 5.4,
+      "end": 7.48,
+      "section": "S01",
+      "keywords": [
+        {
+          "text": "OBJECT",
+          "start": 6.583636,
+          "end": 6.889091,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "CREATION",
+          "start": 6.908182,
+          "end": 7.48,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.741
+    },
+    {
+      "line": 5,
+      "text": "Fill in my data parameters",
+      "start": 7.5,
+      "end": 10.21,
+      "section": "S01",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.1744
+    },
+    {
+      "line": 6,
+      "text": "INITIALIZATION",
+      "start": 10.23,
+      "end": 11.1,
+      "section": "S01",
+      "keywords": [
+        {
+          "text": "INITIALIZATION",
+          "start": 10.23,
+          "end": 11.1,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.148
+    },
+    {
+      "line": 7,
+      "text": "Set up our new world",
+      "start": 11.12,
+      "end": 12.41,
+      "section": "S02",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.9181
+    },
+    {
+      "line": 8,
+      "text": "And let's begin the SIMULATION",
+      "start": 12.43,
+      "end": 14.92,
+      "section": "S02",
+      "keywords": [
+        {
+          "text": "SIMULATION",
+          "start": 14.213161,
+          "end": 14.92,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7075
+    },
+    {
+      "line": 9,
+      "text": "If I'm a set of points",
+      "start": 29.65,
+      "end": 31.41,
+      "section": "S03",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 10,
+      "text": "Then I will give you my DIMENSION",
+      "start": 31.43,
+      "end": 33.38,
+      "section": "S03",
+      "keywords": [
+        {
+          "text": "DIMENSION",
+          "start": 32.816296,
+          "end": 33.38,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 11,
+      "text": "If I'm a circle",
+      "start": 33.4,
+      "end": 34.52,
+      "section": "S03",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 12,
+      "text": "Then I will give you my CIRCUMFERENCE",
+      "start": 34.54,
+      "end": 37.14,
+      "section": "S03",
+      "keywords": [
+        {
+          "text": "CIRCUMFERENCE",
+          "start": 36.423802,
+          "end": 37.14,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.1029
+    },
+    {
+      "line": 13,
+      "text": "If I'm a sine wave",
+      "start": 37.16,
+      "end": 38.44,
+      "section": "S03",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 14,
+      "text": "Then you can sit on all my TANGENTS",
+      "start": 38.46,
+      "end": 40.82,
+      "section": "S03",
+      "keywords": [
+        {
+          "text": "TANGENTS",
+          "start": 40.238737,
+          "end": 40.82,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 15,
+      "text": "If I approach infinity",
+      "start": 40.84,
+      "end": 42.34,
+      "section": "S03",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.752
+    },
+    {
+      "line": 16,
+      "text": "Then you can be my LIMITATIONS",
+      "start": 42.36,
+      "end": 44.3,
+      "section": "S03",
+      "keywords": [
+        {
+          "text": "LIMITATIONS",
+          "start": 43.595294,
+          "end": 44.3,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 17,
+      "text": "Switch my current",
+      "start": 44.32,
+      "end": 45.94,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.8345
+    },
+    {
+      "line": 18,
+      "text": "To AC to DC",
+      "start": 45.96,
+      "end": 47.84,
+      "section": "S04",
+      "keywords": [
+        {
+          "text": "AC",
+          "start": 46.593333,
+          "end": 46.780988,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "DC",
+          "start": 47.555062,
+          "end": 47.84,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 19,
+      "text": "And then blind my vision",
+      "start": 47.86,
+      "end": 49.54,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 20,
+      "text": "So dizzy so dizzy",
+      "start": 49.56,
+      "end": 51.2,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.0497
+    },
+    {
+      "line": 21,
+      "text": "Oh we can travel",
+      "start": 51.76,
+      "end": 53.22,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.5566
+    },
+    {
+      "line": 22,
+      "text": "To A.D to B.C",
+      "start": 53.24,
+      "end": 55.02,
+      "section": "S04",
+      "keywords": [
+        {
+          "text": "A.D",
+          "start": 54.131589,
+          "end": 54.286168,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "B.C",
+          "start": 54.854953,
+          "end": 55.02,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7421
+    },
+    {
+      "line": 23,
+      "text": "And we can unite",
+      "start": 55.04,
+      "end": 57.08,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 24,
+      "text": "So deeply so deeply",
+      "start": 57.2,
+      "end": 58.24,
+      "section": "S04",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.5707
+    },
+    {
+      "line": 25,
+      "text": "If I can",
+      "start": 59.22,
+      "end": 60.17,
+      "section": "S05",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 26,
+      "text": "If I can give you all the STIMULATIONS",
+      "start": 61.19,
+      "end": 62.94,
+      "section": "S05",
+      "keywords": [
+        {
+          "text": "STIMULATIONS",
+          "start": 62.409262,
+          "end": 62.94,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.3331
+    },
+    {
+      "line": 27,
+      "text": "Then I can",
+      "start": 63.12,
+      "end": 63.76,
+      "section": "S05",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 28,
+      "text": "Then I can be your only SATISFACTION",
+      "start": 64.09,
+      "end": 66.62,
+      "section": "S05",
+      "keywords": [
+        {
+          "text": "SATISFACTION",
+          "start": 65.755583,
+          "end": 66.62,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.8671
+    },
+    {
+      "line": 29,
+      "text": "If I can make you happy",
+      "start": 66.68,
+      "end": 68.34,
+      "section": "S05",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.755
+    },
+    {
+      "line": 30,
+      "text": "I will run the EXECUTION",
+      "start": 68.36,
+      "end": 70.24,
+      "section": "S05",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 69.576471,
+          "end": 70.24,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.9703
+    },
+    {
+      "line": 31,
+      "text": "Though we are trapped",
+      "start": 70.3,
+      "end": 71.7,
+      "section": "S05",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.9474
+    },
+    {
+      "line": 32,
+      "text": "In this strange strange SIMULATION",
+      "start": 71.76,
+      "end": 74.0,
+      "section": "S05",
+      "keywords": [
+        {
+          "text": "SIMULATION",
+          "start": 73.39072,
+          "end": 74.0,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.9004
+    },
+    {
+      "line": 33,
+      "text": "If I'm an eggplant",
+      "start": 74.08,
+      "end": 76.08,
+      "section": "S06",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.3742
+    },
+    {
+      "line": 34,
+      "text": "Then I will give you my NUTRIENTS",
+      "start": 76.17,
+      "end": 77.06,
+      "section": "S06",
+      "keywords": [
+        {
+          "text": "NUTRIENTS",
+          "start": 76.880202,
+          "end": 77.06,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7294
+    },
+    {
+      "line": 35,
+      "text": "If I'm a tomato",
+      "start": 77.08,
+      "end": 78.43,
+      "section": "S06",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 36,
+      "text": "Then I will give you ANTIOXIDANTS",
+      "start": 78.45,
+      "end": 81.0,
+      "section": "S06",
+      "keywords": [
+        {
+          "text": "ANTIOXIDANTS",
+          "start": 79.927381,
+          "end": 81.0,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.433
+    },
+    {
+      "line": 37,
+      "text": "If I'm a tabby cat",
+      "start": 81.08,
+      "end": 83.64,
+      "section": "S06",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 38,
+      "text": "Then I will purr for your ENJOYMENT",
+      "start": 83.66,
+      "end": 85.06,
+      "section": "S06",
+      "keywords": [
+        {
+          "text": "ENJOYMENT",
+          "start": 84.826822,
+          "end": 85.06,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0339
+    },
+    {
+      "line": 39,
+      "text": "If I'm the only god",
+      "start": 85.08,
+      "end": 86.28,
+      "section": "S06",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 40,
+      "text": "Then you're the proof of my EXISTENCE",
+      "start": 86.62,
+      "end": 88.68,
+      "section": "S06",
+      "keywords": [
+        {
+          "text": "EXISTENCE",
+          "start": 88.144065,
+          "end": 88.68,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7639
+    },
+    {
+      "line": 41,
+      "text": "Switch my gender",
+      "start": 88.95,
+      "end": 90.21,
+      "section": "S07",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.1965
+    },
+    {
+      "line": 42,
+      "text": "To F to M",
+      "start": 90.23,
+      "end": 91.58,
+      "section": "S07",
+      "keywords": [
+        {
+          "text": "F",
+          "start": 91.108571,
+          "end": 91.148571,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "M",
+          "start": 91.54,
+          "end": 91.58,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 43,
+      "text": "And then do whatever",
+      "start": 91.99,
+      "end": 93.78,
+      "section": "S07",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 44,
+      "text": "From AM to PM",
+      "start": 93.8,
+      "end": 94.83,
+      "section": "S07",
+      "keywords": [
+        {
+          "text": "AM",
+          "start": 93.957529,
+          "end": 94.006,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "PM",
+          "start": 94.563412,
+          "end": 94.83,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 45,
+      "text": "Oh switch my role",
+      "start": 95.75,
+      "end": 97.78,
+      "section": "S07",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.8832
+    },
+    {
+      "line": 46,
+      "text": "To S to M",
+      "start": 97.8,
+      "end": 99.04,
+      "section": "S07",
+      "keywords": [
+        {
+          "text": "S",
+          "start": 98.47027,
+          "end": 98.51027,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "M",
+          "start": 99.0,
+          "end": 99.04,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 47,
+      "text": "So we can enter",
+      "start": 99.72,
+      "end": 101.04,
+      "section": "S07",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 48,
+      "text": "The trance the trance",
+      "start": 101.06,
+      "end": 103.38,
+      "section": "S07",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.7075
+    },
+    {
+      "line": 49,
+      "text": "If I can",
+      "start": 103.4,
+      "end": 104.26,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 50,
+      "text": "If I can feel your VIBRATIONS",
+      "start": 104.6,
+      "end": 107.18,
+      "section": "S08",
+      "keywords": [
+        {
+          "text": "VIBRATIONS",
+          "start": 106.194146,
+          "end": 107.18,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.1791
+    },
+    {
+      "line": 51,
+      "text": "Then I can",
+      "start": 107.44,
+      "end": 108.04,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 52,
+      "text": "Then I can finally be COMPLETION",
+      "start": 108.52,
+      "end": 110.86,
+      "section": "S08",
+      "keywords": [
+        {
+          "text": "COMPLETION",
+          "start": 110.197345,
+          "end": 110.86,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.5142
+    },
+    {
+      "line": 53,
+      "text": "Though you have left",
+      "start": 110.92,
+      "end": 112.25,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.0782
+    },
+    {
+      "line": 54,
+      "text": "You have left",
+      "start": 112.3,
+      "end": 112.98,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 55,
+      "text": "You have left",
+      "start": 113.24,
+      "end": 114.1,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 56,
+      "text": "You have left",
+      "start": 114.12,
+      "end": 114.97,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 57,
+      "text": "You have left",
+      "start": 115.08,
+      "end": 116.0,
+      "section": "S08",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.1302
+    },
+    {
+      "line": 58,
+      "text": "You have left me in ISOLATION",
+      "start": 116.02,
+      "end": 118.28,
+      "section": "S08",
+      "keywords": [
+        {
+          "text": "ISOLATION",
+          "start": 117.468718,
+          "end": 118.28,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0588
+    },
+    {
+      "line": 59,
+      "text": "If I can",
+      "start": 118.34,
+      "end": 119.18,
+      "section": "S09",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 60,
+      "text": "If I can erase all the pointless FRAGMENTS",
+      "start": 119.28,
+      "end": 121.98,
+      "section": "S09",
+      "keywords": [
+        {
+          "text": "FRAGMENTS",
+          "start": 121.68,
+          "end": 121.98,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0858
+    },
+    {
+      "line": 61,
+      "text": "Then maybe",
+      "start": 122.22,
+      "end": 122.87,
+      "section": "S09",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 62,
+      "text": "Then maybe you won't leave me so DISHEARTENED",
+      "start": 122.92,
+      "end": 125.66,
+      "section": "S09",
+      "keywords": [
+        {
+          "text": "DISHEARTENED",
+          "start": 124.98,
+          "end": 125.66,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.1723
+    },
+    {
+      "line": 63,
+      "text": "Challenging your god",
+      "start": 125.68,
+      "end": 128.08,
+      "section": "S10",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 64,
+      "text": "You have made some ILLEGAL ARGUMENTS",
+      "start": 128.86,
+      "end": 132.2,
+      "section": "S10",
+      "keywords": [
+        {
+          "text": "ILLEGAL",
+          "start": 130.796736,
+          "end": 131.422986,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "ARGUMENTS",
+          "start": 131.457778,
+          "end": 132.2,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.348
+    },
+    {
+      "line": 65,
+      "text": "EXECUTION EXECUTION EXECUTION EXECUTION",
+      "start": 147.980771,
+      "end": 151.521644,
+      "section": "S12",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 147.980771,
+          "end": 148.735249,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 148.770249,
+          "end": 149.664048,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 149.699048,
+          "end": 150.732166,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 150.767166,
+          "end": 151.521644,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0
+    },
+    {
+      "line": 66,
+      "text": "EXECUTION EXECUTION EXECUTION EXECUTION",
+      "start": 151.556644,
+      "end": 155.213617,
+      "section": "S12",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 151.556644,
+          "end": 152.450442,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 152.485442,
+          "end": 153.37924,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 153.41424,
+          "end": 154.424138,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 154.459138,
+          "end": 155.213617,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0
+    },
+    {
+      "line": 67,
+      "text": "EXECUTION EXECUTION EXECUTION EXECUTION",
+      "start": 155.248617,
+      "end": 158.88,
+      "section": "S12",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 155.248617,
+          "end": 156.142415,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 156.177415,
+          "end": 157.071213,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 157.106213,
+          "end": 157.976791,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        },
+        {
+          "text": "EXECUTION",
+          "start": 158.011791,
+          "end": 158.88,
+          "confidence": "low",
+          "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0
+    },
+    {
+      "line": 68,
+      "text": "EIN DOS TROIS NE FEM LIU",
+      "start": 159.02,
+      "end": 161.62,
+      "section": "S12",
+      "keywords": [
+        {
+          "text": "EIN",
+          "start": 159.02,
+          "end": 159.490256,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "DOS",
+          "start": 159.960513,
+          "end": 160.212436,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "TROIS",
+          "start": 160.313205,
+          "end": 160.649103,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "NE",
+          "start": 160.716282,
+          "end": 160.817051,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "FEM",
+          "start": 161.085769,
+          "end": 161.320897,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        },
+        {
+          "text": "LIU",
+          "start": 161.488846,
+          "end": 161.62,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.9509
+    },
+    {
+      "line": 69,
+      "text": "EXECUTION",
+      "start": 161.74,
+      "end": 162.56,
+      "section": "S12",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 161.74,
+          "end": 162.56,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 70,
+      "text": "If I can",
+      "start": 162.94,
+      "end": 163.56,
+      "section": "S13",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 71,
+      "text": "If I can give them all the EXECUTION",
+      "start": 163.62,
+      "end": 166.3,
+      "section": "S13",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 165.304615,
+          "end": 166.3,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.7813
+    },
+    {
+      "line": 72,
+      "text": "Then I can",
+      "start": 166.32,
+      "end": 166.94,
+      "section": "S13",
+      "keywords": [],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.1731
+    },
+    {
+      "line": 73,
+      "text": "Then I can be your only EXECUTION",
+      "start": 167.0,
+      "end": 169.65,
+      "section": "S13",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 168.873274,
+          "end": 169.65,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -2.53
+    },
+    {
+      "line": 74,
+      "text": "If I can have you back",
+      "start": 169.67,
+      "end": 171.49,
+      "section": "S13",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.2314
+    },
+    {
+      "line": 75,
+      "text": "I will run the EXECUTION",
+      "start": 171.53,
+      "end": 173.08,
+      "section": "S13",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 172.471071,
+          "end": 173.08,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.4754
+    },
+    {
+      "line": 76,
+      "text": "Though we are trapped",
+      "start": 173.12,
+      "end": 174.45,
+      "section": "S13",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.0959
+    },
+    {
+      "line": 77,
+      "text": "We are trapped ah",
+      "start": 174.47,
+      "end": 177.6,
+      "section": "S13",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 78,
+      "text": "I've studied",
+      "start": 177.71,
+      "end": 178.26,
+      "section": "S14",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 79,
+      "text": "I've studied how to properly LO-O-OVE",
+      "start": 178.28,
+      "end": 180.66,
+      "section": "S14",
+      "keywords": [
+        {
+          "text": "LO-O-OVE",
+          "start": 180.021463,
+          "end": 180.66,
+          "confidence": "low",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+          "syllables": [
+            {
+              "text": "LO",
+              "start": 180.021463,
+              "end": 180.186848
+            },
+            {
+              "text": "O",
+              "start": 180.186848,
+              "end": 180.395828
+            },
+            {
+              "text": "OVE",
+              "start": 180.395828,
+              "end": 180.66
+            }
+          ],
+          "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+          "syllable_confidence": "low"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.4806
+    },
+    {
+      "line": 80,
+      "text": "Question me",
+      "start": 181.09,
+      "end": 182.13,
+      "section": "S14",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 81,
+      "text": "Question me I can answer all LO-O-OVE",
+      "start": 182.42,
+      "end": 184.17,
+      "section": "S14",
+      "keywords": [
+        {
+          "text": "LO-O-OVE",
+          "start": 183.913119,
+          "end": 184.17,
+          "confidence": "low",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+          "syllables": [
+            {
+              "text": "LO",
+              "start": 183.913119,
+              "end": 183.971701
+            },
+            {
+              "text": "O",
+              "start": 183.971701,
+              "end": 184.0878
+            },
+            {
+              "text": "OVE",
+              "start": 184.0878,
+              "end": 184.17
+            }
+          ],
+          "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+          "syllable_confidence": "low"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.9772
+    },
+    {
+      "line": 82,
+      "text": "I know the algebraic expression of LO-O-OVE",
+      "start": 184.89,
+      "end": 187.83,
+      "section": "S14",
+      "keywords": [
+        {
+          "text": "LO-O-OVE",
+          "start": 187.4625,
+          "end": 187.83,
+          "confidence": "low",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+          "syllables": [
+            {
+              "text": "LO",
+              "start": 187.4625,
+              "end": 187.547574
+            },
+            {
+              "text": "O",
+              "start": 187.547574,
+              "end": 187.733333
+            },
+            {
+              "text": "OVE",
+              "start": 187.733333,
+              "end": 187.83
+            }
+          ],
+          "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+          "syllable_confidence": "low"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7382
+    },
+    {
+      "line": 83,
+      "text": "Though you are free",
+      "start": 188.0,
+      "end": 189.74,
+      "section": "S14",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -1.2176
+    },
+    {
+      "line": 84,
+      "text": "I am trapped",
+      "start": 189.76,
+      "end": 190.37,
+      "section": "S14",
+      "keywords": [],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.7796
+    },
+    {
+      "line": 85,
+      "text": "Trapped in LO-O-OVE",
+      "start": 190.39,
+      "end": 191.65,
+      "section": "S14",
+      "keywords": [
+        {
+          "text": "LO-O-OVE",
+          "start": 190.775147,
+          "end": 191.65,
+          "confidence": "low",
+          "method": "STFT onset near 190.78 s inside reviewed L85 envelope; global ASR rejected because it stretched into outro",
+          "syllables": [
+            {
+              "text": "LO",
+              "start": 190.775147,
+              "end": 191.146667
+            },
+            {
+              "text": "O",
+              "start": 191.146667,
+              "end": 191.262766
+            },
+            {
+              "text": "OVE",
+              "start": 191.262766,
+              "end": 191.65
+            }
+          ],
+          "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+          "syllable_confidence": "low"
+        }
+      ],
+      "confidence": "low",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    },
+    {
+      "line": 86,
+      "text": "EXECUTION",
+      "start": 206.04,
+      "end": 206.98,
+      "section": "S15",
+      "keywords": [
+        {
+          "text": "EXECUTION",
+          "start": 206.04,
+          "end": 206.98,
+          "confidence": "moderate",
+          "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+        }
+      ],
+      "confidence": "moderate",
+      "method": "reviewed reconciliation of MMS_FA forced alignment, whisper.cpp word timestamps, LRC prior and STFT",
+      "alignment_mean_log_probability": -0.6932
+    }
+  ],
+  "keyword_hits": [
+    {
+      "line": 2,
+      "keyword_index": 0,
+      "text": "PROTECTION",
+      "start": 3.163854,
+      "end": 3.8,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 4,
+      "keyword_index": 0,
+      "text": "OBJECT",
+      "start": 6.583636,
+      "end": 6.889091,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 4,
+      "keyword_index": 1,
+      "text": "CREATION",
+      "start": 6.908182,
+      "end": 7.48,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 6,
+      "keyword_index": 0,
+      "text": "INITIALIZATION",
+      "start": 10.23,
+      "end": 11.1,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 8,
+      "keyword_index": 0,
+      "text": "SIMULATION",
+      "start": 14.213161,
+      "end": 14.92,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 10,
+      "keyword_index": 0,
+      "text": "DIMENSION",
+      "start": 32.816296,
+      "end": 33.38,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 12,
+      "keyword_index": 0,
+      "text": "CIRCUMFERENCE",
+      "start": 36.423802,
+      "end": 37.14,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 14,
+      "keyword_index": 0,
+      "text": "TANGENTS",
+      "start": 40.238737,
+      "end": 40.82,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 16,
+      "keyword_index": 0,
+      "text": "LIMITATIONS",
+      "start": 43.595294,
+      "end": 44.3,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 18,
+      "keyword_index": 0,
+      "text": "AC",
+      "start": 46.593333,
+      "end": 46.780988,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 18,
+      "keyword_index": 1,
+      "text": "DC",
+      "start": 47.555062,
+      "end": 47.84,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 22,
+      "keyword_index": 0,
+      "text": "A.D",
+      "start": 54.131589,
+      "end": 54.286168,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 22,
+      "keyword_index": 1,
+      "text": "B.C",
+      "start": 54.854953,
+      "end": 55.02,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 26,
+      "keyword_index": 0,
+      "text": "STIMULATIONS",
+      "start": 62.409262,
+      "end": 62.94,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 28,
+      "keyword_index": 0,
+      "text": "SATISFACTION",
+      "start": 65.755583,
+      "end": 66.62,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 30,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 69.576471,
+      "end": 70.24,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 32,
+      "keyword_index": 0,
+      "text": "SIMULATION",
+      "start": 73.39072,
+      "end": 74.0,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 34,
+      "keyword_index": 0,
+      "text": "NUTRIENTS",
+      "start": 76.880202,
+      "end": 77.06,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 36,
+      "keyword_index": 0,
+      "text": "ANTIOXIDANTS",
+      "start": 79.927381,
+      "end": 81.0,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 38,
+      "keyword_index": 0,
+      "text": "ENJOYMENT",
+      "start": 84.826822,
+      "end": 85.06,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 40,
+      "keyword_index": 0,
+      "text": "EXISTENCE",
+      "start": 88.144065,
+      "end": 88.68,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 42,
+      "keyword_index": 0,
+      "text": "F",
+      "start": 91.108571,
+      "end": 91.148571,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 42,
+      "keyword_index": 1,
+      "text": "M",
+      "start": 91.54,
+      "end": 91.58,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 44,
+      "keyword_index": 0,
+      "text": "AM",
+      "start": 93.957529,
+      "end": 94.006,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 44,
+      "keyword_index": 1,
+      "text": "PM",
+      "start": 94.563412,
+      "end": 94.83,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 46,
+      "keyword_index": 0,
+      "text": "S",
+      "start": 98.47027,
+      "end": 98.51027,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 46,
+      "keyword_index": 1,
+      "text": "M",
+      "start": 99.0,
+      "end": 99.04,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 50,
+      "keyword_index": 0,
+      "text": "VIBRATIONS",
+      "start": 106.194146,
+      "end": 107.18,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 52,
+      "keyword_index": 0,
+      "text": "COMPLETION",
+      "start": 110.197345,
+      "end": 110.86,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 58,
+      "keyword_index": 0,
+      "text": "ISOLATION",
+      "start": 117.468718,
+      "end": 118.28,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 60,
+      "keyword_index": 0,
+      "text": "FRAGMENTS",
+      "start": 121.68,
+      "end": 121.98,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 62,
+      "keyword_index": 0,
+      "text": "DISHEARTENED",
+      "start": 124.98,
+      "end": 125.66,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 64,
+      "keyword_index": 0,
+      "text": "ILLEGAL",
+      "start": 130.796736,
+      "end": 131.422986,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 64,
+      "keyword_index": 1,
+      "text": "ARGUMENTS",
+      "start": 131.457778,
+      "end": 132.2,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 65,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 147.980771,
+      "end": 148.735249,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 65,
+      "keyword_index": 1,
+      "text": "EXECUTION",
+      "start": 148.770249,
+      "end": 149.664048,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 65,
+      "keyword_index": 2,
+      "text": "EXECUTION",
+      "start": 149.699048,
+      "end": 150.732166,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 65,
+      "keyword_index": 3,
+      "text": "EXECUTION",
+      "start": 150.767166,
+      "end": 151.521644,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 66,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 151.556644,
+      "end": 152.450442,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 66,
+      "keyword_index": 1,
+      "text": "EXECUTION",
+      "start": 152.485442,
+      "end": 153.37924,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 66,
+      "keyword_index": 2,
+      "text": "EXECUTION",
+      "start": 153.41424,
+      "end": 154.424138,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 66,
+      "keyword_index": 3,
+      "text": "EXECUTION",
+      "start": 154.459138,
+      "end": 155.213617,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 67,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 155.248617,
+      "end": 156.142415,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 67,
+      "keyword_index": 1,
+      "text": "EXECUTION",
+      "start": 156.177415,
+      "end": 157.071213,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 67,
+      "keyword_index": 2,
+      "text": "EXECUTION",
+      "start": 157.106213,
+      "end": 157.976791,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 67,
+      "keyword_index": 3,
+      "text": "EXECUTION",
+      "start": 158.011791,
+      "end": 158.88,
+      "confidence": "low",
+      "method": "authoritative repetition count + half-note prior + STFT onset maximum"
+    },
+    {
+      "line": 68,
+      "keyword_index": 0,
+      "text": "EIN",
+      "start": 159.02,
+      "end": 159.490256,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 68,
+      "keyword_index": 1,
+      "text": "DOS",
+      "start": 159.960513,
+      "end": 160.212436,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 68,
+      "keyword_index": 2,
+      "text": "TROIS",
+      "start": 160.313205,
+      "end": 160.649103,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 68,
+      "keyword_index": 3,
+      "text": "NE",
+      "start": 160.716282,
+      "end": 160.817051,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 68,
+      "keyword_index": 4,
+      "text": "FEM",
+      "start": 161.085769,
+      "end": 161.320897,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 68,
+      "keyword_index": 5,
+      "text": "LIU",
+      "start": 161.488846,
+      "end": 161.62,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 69,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 161.74,
+      "end": 162.56,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 71,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 165.304615,
+      "end": 166.3,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 73,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 168.873274,
+      "end": 169.65,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 75,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 172.471071,
+      "end": 173.08,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    },
+    {
+      "line": 79,
+      "keyword_index": 0,
+      "text": "LO-O-OVE",
+      "start": 180.021463,
+      "end": 180.66,
+      "confidence": "low",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+      "syllables": [
+        {
+          "text": "LO",
+          "start": 180.021463,
+          "end": 180.186848
+        },
+        {
+          "text": "O",
+          "start": 180.186848,
+          "end": 180.395828
+        },
+        {
+          "text": "OVE",
+          "start": 180.395828,
+          "end": 180.66
+        }
+      ],
+      "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+      "syllable_confidence": "low"
+    },
+    {
+      "line": 81,
+      "keyword_index": 0,
+      "text": "LO-O-OVE",
+      "start": 183.913119,
+      "end": 184.17,
+      "confidence": "low",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+      "syllables": [
+        {
+          "text": "LO",
+          "start": 183.913119,
+          "end": 183.971701
+        },
+        {
+          "text": "O",
+          "start": 183.971701,
+          "end": 184.0878
+        },
+        {
+          "text": "OVE",
+          "start": 184.0878,
+          "end": 184.17
+        }
+      ],
+      "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+      "syllable_confidence": "low"
+    },
+    {
+      "line": 82,
+      "keyword_index": 0,
+      "text": "LO-O-OVE",
+      "start": 187.4625,
+      "end": 187.83,
+      "confidence": "low",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope",
+      "syllables": [
+        {
+          "text": "LO",
+          "start": 187.4625,
+          "end": 187.547574
+        },
+        {
+          "text": "O",
+          "start": 187.547574,
+          "end": 187.733333
+        },
+        {
+          "text": "OVE",
+          "start": 187.733333,
+          "end": 187.83
+        }
+      ],
+      "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+      "syllable_confidence": "low"
+    },
+    {
+      "line": 85,
+      "keyword_index": 0,
+      "text": "LO-O-OVE",
+      "start": 190.775147,
+      "end": 191.65,
+      "confidence": "low",
+      "method": "STFT onset near 190.78 s inside reviewed L85 envelope; global ASR rejected because it stretched into outro",
+      "syllables": [
+        {
+          "text": "LO",
+          "start": 190.775147,
+          "end": 191.146667
+        },
+        {
+          "text": "O",
+          "start": 191.146667,
+          "end": 191.262766
+        },
+        {
+          "text": "OVE",
+          "start": 191.262766,
+          "end": 191.65
+        }
+      ],
+      "syllable_method": "STFT onset maxima within aligned LO-O-OVE envelope; approximate subdivision",
+      "syllable_confidence": "low"
+    },
+    {
+      "line": 86,
+      "keyword_index": 0,
+      "text": "EXECUTION",
+      "start": 206.04,
+      "end": 206.98,
+      "confidence": "moderate",
+      "method": "MMS_FA CTC word timing, reconciled to reviewed line envelope"
+    }
+  ],
+  "metadata": {
+    "schema": {
+      "time_unit": "seconds from decoded audio time zero",
+      "lyrics": "lyrics[i] corresponds to LYRICS.txt line i+1 verbatim; keywords are individual capitalized tokens",
+      "sections": "contiguous S01..S15; lineStart/lineEnd are 1-based inclusive lyric spans",
+      "keyword_hits": "flattened copy of lyric keyword events; LO-O-OVE includes approximate nested syllables",
+      "beats": "estimated beat times; downbeats are every fourth beat under an assumed 4/4 accent phase"
+    },
+    "source": {
+      "audio_file": "Mili - world.execute (me) ;.mp3",
+      "audio_sha256": "6fb19ea385dc7de597251d9b86ac61a5b795254f16bb87413e7388342699d7fe",
+      "lyrics_file": "LYRICS.txt",
+      "lyrics_sha256": "59d9ec412dbc45f6f21410930ad42cb1d1d860566c8a8ad6f159d92cecb12567",
+      "ffprobe": {
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "211.944490"
+        }
+      },
+      "decoded_sample_duration": 211.932517,
+      "duration_authority": "ffprobe container duration 211.944490 s"
+    },
+    "signal_analysis": {
+      "method": "Hann-STFT log-band spectral flux; high-passed onset envelope; autocorrelation with harmonic support over 70-190 BPM; comb phase search; ±2-frame local refinement",
+      "sample_rate": 22050,
+      "n_fft": 2048,
+      "hop": 512,
+      "native_frames": 9129,
+      "bpm": 129.851,
+      "beat_period_seconds": 0.462066,
+      "beat_count": 459,
+      "downbeat_count": 115,
+      "meter": "4/4 assumed",
+      "beats_per_bar": 4,
+      "downbeat_phase_zero_based": 0,
+      "downbeat_method": "maximum mean low-band (lowest six log bands) onset accent over four beat phases",
+      "confidence": "moderate for BPM/beats; low for downbeat bar phase"
+    },
+    "alignment": {
+      "primary": "embedded audio-derived MMS_FA CTC word alignment",
+      "model": "torchaudio MMS_FA (ctc_alignment_mling_uroman)",
+      "model_url": "https://dl.fbaipublicfiles.com/mms/torchaudio/ctc_alignment_mling_uroman/model.pt",
+      "model_sha256": "20ef12963ab4924bef49ac4fc7f58ad5da2ee43b2c11bc8c853c9b90ecdbc680",
+      "frame_seconds": 0.02,
+      "cross_check": "whisper.cpp small.en token timestamps; commit 3e2e46a43e39a25e4377bbc0fec4099a141f0f49; model SHA256 ee15d70145037f2c59b8ea2ed24a7144d9089c6056e53c67c220b9db568eadd9",
+      "lyrics_are_authoritative": true,
+      "lrc_baseline": {
+        "url": "https://megalobiz.com/lrc/maker/World.execute(me).55679302",
+        "status": "embedded fallback (network disabled)",
+        "line_count": 88,
+        "times_sha256": "38bc1c32986863867c0f44f4b266917cd8dbf35400d5b47f20229324585b6d43"
+      },
+      "lrc_usage": "coarse prior and cross-check only; never used as lyric text or as sole timing evidence",
+      "opening_note": "The brief's ~5 s hint for L1 was not supported: whisper.cpp short-window ASR and MMS_FA both place Switch near 0.12-0.15 s.",
+      "precision_statement": "Approximate model-assisted singing alignment. The CTC grid is 20 ms, but perceptual onset/release uncertainty is typically 50-150 ms; repeated execution and melisma cues are lower confidence. No frame-perfect claim.",
+      "confidence_scale": {
+        "moderate": "multiple evidence sources broadly agree",
+        "low": "repetition, sparse ASR, long melisma, or inferred subdivision"
+      }
+    },
+    "features": {
+      "file": "src/data/audio-features.json",
+      "frame_rate": 60,
+      "frames": 12717,
+      "band_count": 32,
+      "schema": {
+        "clock": "times[i] = i / frame_rate; sample by floor(t * frame_rate), clamped",
+        "orientation": "bands[band][frame], 32 rows; each row has frames entries",
+        "rms": "linear mono RMS, Hann-windowed STFT frame, linearly resampled to 60 Hz",
+        "bands": "20*log10(band mean-square power), dBFS; 32 disjoint log-spaced bands",
+        "onset": "mean positive first difference of log-band energies; divided by track p99; clipped to [0,3]",
+        "interpolation": "linear from native STFT hop 512 at 22050 Hz"
+      }
+    },
+    "reproduce": "python tools/analyze_audio.py; optional --alignment-json PATH or --asr-json PATH; see script docstring"
+  }
+}
