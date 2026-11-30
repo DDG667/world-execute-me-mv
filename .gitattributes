@@ -1,0 +1,5 @@
+# Exclude AIGC source and tooling from GitHub Linguist language statistics
+src/** linguist-generated=true
+tools/** linguist-generated=true
+*.ts linguist-generated=true
+index.html linguist-generated=true
