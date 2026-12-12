@@ -1,5 +1,6 @@
 # world.execute(me); — Real-Time Mathematical Music Film (`v2.0.0`)
 
+[![CI](https://github.com/DDG667/world-execute-me-mv/actions/workflows/ci.yml/badge.svg)](https://github.com/DDG667/world-execute-me-mv/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e6b52e.svg)](LICENSE)
 ![WebGL2](https://img.shields.io/badge/WebGL2-Three.js-5b9bd5.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x%2F7-3178c6.svg)
@@ -56,13 +57,14 @@ npm run benchmark     # Measure 90-frame per-scene cadence into docs/performance
 
 ```text
 .
-├── LICENSE                        # MIT License + third-party audio/lyrics copyright notice
+├── LICENSE                        # MIT License
+├── NOTICE                         # Third-party audio/lyrics copyright notice
 ├── LYRICS.txt                     # 86 authoritative lyric lines
 ├── index.html
 ├── package.json
 ├── vite.config.ts                 # Chunked production Vite 8 build
 ├── public/audio/
-│   └── world-execute-me.mp3       # User-supplied Mili track (excluded from MIT license)
+│   └── world-execute-me.mp3       # Mili track (excluded from MIT license; see NOTICE)
 ├── src/
 │   ├── audio/                     # AudioPlayer + O(1) precomputed AudioBus
 │   ├── core/                      # Film orchestrator, 4× MSAA HDR PostChain, math & overlay
@@ -122,4 +124,4 @@ npm run render -- --output render/full --clean-frames
 ## License & Copyright Notice
 
 - All source code, shaders, build tooling, baked derived datasets (`gpt2-attention.json`, `eggplant-nutrients.json`, `lycopene-spectrum.json`, `audio-features.json`), and documentation in this repository are released under the [**MIT License**](LICENSE).
-- **Exception:** `public/audio/world-execute-me.mp3` and `LYRICS.txt` remain the copyrighted property of **Mili** (*Miracle Milk*) and are **excluded** from the MIT License.
+- **Exception:** `public/audio/world-execute-me.mp3` and `LYRICS.txt` remain the copyrighted property of **Mili** (*Miracle Milk*) and are **excluded** from the MIT License (see [NOTICE](NOTICE)).

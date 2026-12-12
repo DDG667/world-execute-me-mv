@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-Party Content Notice
-
-The audio track (`public/audio/world-execute-me.mp3`) and lyrics (`LYRICS.txt`)
-are the copyrighted work of Mili (from the album *Miracle Milk*) and are
-explicitly excluded from the MIT License above. All rights in the musical
-recording and lyrics remain with their respective copyright owners.
