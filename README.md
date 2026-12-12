@@ -2,10 +2,13 @@
 
 [![CI](https://github.com/DDG667/world-execute-me-mv/actions/workflows/ci.yml/badge.svg)](https://github.com/DDG667/world-execute-me-mv/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e6b52e.svg)](LICENSE)
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-world--execute--me.namddg667.top-7aa2f7.svg)](https://world-execute-me.namddg667.top/)
 ![WebGL2](https://img.shields.io/badge/WebGL2-Three.js-5b9bd5.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x%2F7-3178c6.svg)
 
 An original, real-time Three.js / WebGL2 music film interpreting **Mili — *world.execute(me);*** (*Miracle Milk*). The full `211.94449`-second track drives a deterministic 15-chapter film (`S01`–`S15`) about creation, attention, isolation, corruption, execution, and love.
+
+- **Live Preview:** https://world-execute-me.namddg667.top/
 
 Instead of pre-rendered video clips or decorative particles, every chapter constructs live 3D geometry and shaders from real mathematics and committed empirical data: Euler polyhedra, a 46-route double-sided PCB, a He-normal weight matrix, GPT-2 BPE tokens and causal attention, USDA nutrient mass flows, a literature-constrained lycopene absorption spectrum, GPGPU Chladni nodal plates, Bessel membrane zeros, Dijkstra crack paths, caught IEEE-754 / JS exceptions, a GPU fork tree, nine mathematical heart curves, Fourier epicycles, and a ray-marched Taubin heart.
 
